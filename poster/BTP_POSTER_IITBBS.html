@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>HALO - 42x21 BTP Poster | IIT Bhubaneswar</title>
+<style>
+  @page {
+    size: 42in 21in;
+    margin: 0;
+  }
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    color-adjust: exact !important;
+  }
+  body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    background: #d6d3cd;
+    color: #1f2933;
+    display: flex;
+    justify-content: center;
+    padding: 16px;
+  }
+  svg text {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  }
+  /* Exact 2:1 (42 in x 21 in) = 2520 x 1260 */
+  .poster {
+    width: 2520px;
+    height: 1260px;
+    background: #f3f6fa;
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.16);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+
+  /* MINIMALIST LIGHT HEADER */
+  .header {
+    background: #ffffff;
+    color: #1f2933;
+    padding: 12px 30px;
+    border-top: 8px solid #3a7d5c;
+    border-bottom: 2px solid #d4ccc0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    height: 106px;
+    flex-shrink: 0;
+  }
+  .header-left { flex: 1; }
+  .header h1 {
+    font-size: 25.5px;
+    font-weight: 800;
+    color: #143d2b;
+    line-height: 1.18;
+    letter-spacing: -0.3px;
+    margin-bottom: 6px;
+  }
+  .header-meta {
+    font-size: 14.5px;
+    color: #5c5346;
+  }
+  .header-meta strong { color: #1f2933; font-weight: 700; }
+
+  .header-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+  }
+  .inst-block {
+    text-align: right;
+    padding-right: 16px;
+    border-right: 2px solid #e8e3da;
+  }
+  .inst-block .uni {
+    font-size: 17px;
+    font-weight: 800;
+    color: #3a7d5c;
+  }
+  .inst-block .dept {
+    font-size: 12.5px;
+    color: #5c5346;
+    line-height: 1.3;
+  }
+  .qr-box {
+    width: 66px;
+    height: 66px;
+    border: 2px solid #3a7d5c;
+    border-radius: 6px;
+    background: #f8fbff;
+    color: #143d2b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10.5px;
+    font-weight: 700;
+    text-align: center;
+    line-height: 1.2;
+  }
+
+  /* MAIN LAYOUT: TOP HORIZONTAL BANNER + ALIGNED 3x2 GRID BELOW */
+  .main-stack {
+    flex: 1;
+    padding: 12px 16px;
+    display: grid;
+    grid-template-rows: 232px 474px 404px;
+    gap: 10px;
+    min-height: 0;
+  }
+
+  .banner-grid {
+    display: grid;
+    grid-template-columns: 0.72fr 1.12fr 1.24fr 1.06fr 0.86fr;
+    gap: 12px;
+    height: 100%;
+    align-items: stretch;
+  }
+  .banner-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 8px;
+    padding-right: 14px;
+    border-right: 1px solid #e8e3da;
+    min-height: 0;
+  }
+  .banner-col p, .banner-col li {
+    line-height: 1.42;
+  }
+  .banner-col li {
+    margin-bottom: 9px;
+  }
+  .banner-col:last-child {
+    padding-right: 0;
+    border-right: none;
+  }
+
+  .grid-row-3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 12px;
+    min-height: 0;
+  }
+
+  /* CLEAN SECTION BOXES */
+  .box {
+    background: #ffffff;
+    border: 1.5px solid #d4ccc0;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    min-height: 0;
+  }
+  .box-hdr {
+    background: #3a7d5c;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 6px 14px;
+    letter-spacing: 0.2px;
+    flex-shrink: 0;
+  }
+  .box-hdr.charcoal {
+    background: #f0eae0;
+    color: #3d3326;
+    border-bottom: 1.5px solid #cbbda8;
+  }
+  .box-body {
+    padding: 8px 12px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 7px;
+    min-height: 0;
+  }
+  .grid-row-3:last-child .box-body > .note,
+  .grid-row-3:last-child .box-body > .note-gray {
+    margin-top: auto;
+  }
+  .box-top {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-height: 0;
+  }
+  .svg-wrap {
+    width: 100%;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    min-height: 0;
+  }
+  .svg-wrap svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .sub-h {
+    font-size: 12px;
+    font-weight: 700;
+    color: #2d6a4f;
+    border-bottom: 1.5px solid #cbd5e1;
+    padding-bottom: 2px;
+    margin-bottom: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+  }
+
+  p, li {
+    font-size: 11.8px;
+    line-height: 1.35;
+    color: #27333f;
+    font-weight: 400;
+  }
+  strong { font-weight: 700; color: #143d2b; }
+  ul, ol {
+    padding-left: 16px;
+    margin-top: 2px;
+  }
+  li { margin-bottom: 5.5px; }
+  code {
+    font-family: "Consolas", monospace;
+    font-size: 11px;
+    color: #2d6a4f;
+  }
+
+  .note {
+    background: #edf6f0;
+    border: 1px solid #b7d7c5;
+    border-left: 4px solid #3a7d5c;
+    padding: 5px 9px;
+    border-radius: 4px;
+    font-size: 11.4px;
+    line-height: 1.32;
+    color: #1f2933;
+    flex-shrink: 0;
+  }
+  .note-gray {
+    background: #f6f3ed;
+    border: 1px solid #d6cfc4;
+    border-left: 4px solid #b8aa96;
+    padding: 5px 9px;
+    border-radius: 4px;
+    font-size: 11.4px;
+    line-height: 1.32;
+    color: #1f2933;
+    flex-shrink: 0;
+  }
+
+  /* TABLES */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11.3px;
+  }
+  th {
+    background: #3a7d5c;
+    color: #ffffff;
+    font-weight: 700;
+    padding: 4px 4px;
+    text-align: center;
+  }
+  th:first-child, td:first-child { text-align: left; padding-left: 6px; }
+  td {
+    padding: 3.5px 4px;
+    border-bottom: 1px solid #e8e3da;
+    text-align: center;
+    font-weight: 400;
+  }
+  tr.row-ref { background: #f0f4f1; font-weight: 600; }
+  tr.row-best { background: #d6ebde; font-weight: 700; color: #143d2b; }
+
+  .json-box {
+    background: #1f2933;
+    color: #f5f7fa;
+    font-family: "Consolas", monospace;
+    font-size: 10.8px;
+    line-height: 1.35;
+    padding: 7px 10px;
+    border-radius: 5px;
+    white-space: pre-wrap;
+  }
+  .jk { color: #2d6a4f; }
+  .js { color: #f5f7fa; }
+  .jn { color: #d4ccc0; }
+
+  .split-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .tax-card {
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    padding: 6px 8px;
+    background: #f8fbff;
+  }
+  .tax-card.gray {
+    border-color: #d6cfc4;
+    background: #faf8f4;
+  }
+
+  @media print {
+    body { padding: 0; background: #ffffff; }
+    .poster { box-shadow: none; width: 2520px; height: 1260px; zoom: 1.6; }
+  }
+</style>
+</head>
+<body>
+<div class="poster">
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-left">
+      <h1>HALO: Single-Pass Multimodal Hallucination Localization, Editing, and Prompt-Image Faithfulness</h1>
+      <div class="header-meta">
+        <strong>Kandula Joji Kumar</strong> (Roll No: 23CS01029) &nbsp;&bull;&nbsp;
+        <strong>Supervisor:</strong> Dr. Ram Prasad Padhy
+      </div>
+    </div>
+    <div class="header-right">
+      <div class="inst-block">
+        <div class="uni">IIT Bhubaneswar</div>
+        <div class="dept">Department of Computer Science and Engineering,<br/>School of Electrical &amp; Computer Sciences (SECS)</div>
+      </div>
+      <div class="qr-box">QR CODE<br/>GitHub</div>
+    </div>
+  </header>
+
+  <!-- MAIN STACK -->
+  <div class="main-stack">
+
+    <!-- ==================== 1. FULL-WIDTH HORIZONTAL BANNER BOX ==================== -->
+    <section class="box">
+      <div class="box-hdr">1. Video Dataset Preparation, Problem Statement, Proposed Idea (Stage I &amp; II), Taxonomy &amp; Dataset</div>
+      <div class="box-body">
+        <div class="banner-grid">
+
+          <!-- COL 1 (FIRST): VIDEO SUMMARIZATION DATASET PREPARATION -->
+          <div class="banner-col">
+            <div>
+              <div class="sub-h">Video Summarization Dataset</div>
+              <ul>
+                <li><strong>15s Subclip Partitioning:</strong> Dividing longer videos (45+ sec) into consecutive 15-second subclips for a companion dataset.</li>
+                <li><strong>Two-Level Summaries:</strong> Writing one summary per 15s subclip plus one overall parent summary for the full video.</li>
+              </ul>
+            </div>
+            <div class="note-gray" style="font-size:10.9px;">
+              <strong>Scope:</strong> Subclip summaries cover 15s events; parent summaries cover the combined video.
+            </div>
+          </div>
+
+          <!-- COL 2: PROBLEM STATEMENT -->
+          <div class="banner-col">
+            <div>
+              <div class="sub-h">Problem Statement</div>
+              <ul>
+                <li><strong>No Span or Fix:</strong> Existing detectors only flag whole outputs as wrong without marking which words are false or fixing them.</li>
+                <li><strong>72B Cost &amp; Reference Need:</strong> ZINA-72B requires 72B params (~144+ GB VRAM in 16-bit), 2 passes, and a human reference caption.</li>
+                <li><strong>T2I Prompt Gap:</strong> Image generators miss prompt details, while CLIPScore gives only one overall number.</li>
+              </ul>
+            </div>
+            <div class="note-gray" style="font-size:10.9px;">
+              <strong>Goal:</strong> Unify detection, editing, and faithfulness checks in one lightweight pass.
+            </div>
+          </div>
+
+          <!-- COL 3: PROPOSED IDEA (STAGE I & STAGE II) -->
+          <div class="banner-col">
+            <div>
+              <div class="sub-h">Proposed Idea: Stage I &amp; Stage II</div>
+              <ul>
+                <li><strong>Stage I Part 1 (Unified SFT):</strong> Train one reference-free 7B VLM (138.4K HalLoc) to predict decision, false span, category, and minimal edit in 1 pass.</li>
+                <li><strong>Stage I Part 2 (LN-DPO):</strong> Align cp2000 on 1,170 pairs using length-normalized DPO (1/|y|) + 0.5 NLL + FP/FN guards to balance P/R without length collapse.</li>
+                <li><strong>Stage II (HALO-Gen):</strong> Reverse 57.9K HalLoc-Caption pairs + T2I benchmarks (RichHF-18K, EvalMuse-40K, GenEval) to localize violated prompt constraints and guide image repair.</li>
+              </ul>
+            </div>
+            <div class="note" style="font-size:10.9px; margin-top:auto;">
+              <strong>Core Shift:</strong> 10x smaller (7B vs. 72B), 1 forward pass, zero reference caption needed.
+            </div>
+          </div>
+
+          <!-- COL 4: TAXONOMY ALIGNMENT -->
+          <div class="banner-col">
+            <div>
+              <div class="sub-h">Taxonomy: ZINA (72B) vs. HALO</div>
+              <div style="display:flex; flex-direction:column; gap:10px; margin-top:4px;">
+                <div class="tax-card gray" style="padding:8px 10px;">
+                  <div style="font-size:11.4px; font-weight:700; color:#323f4b; margin-bottom:3px;">ZINA (72B, CVPR 2026) &bull; VisionHall (6.9K + 20K)</div>
+                  <p style="font-size:10.8px; line-height:1.38;"><strong>Data:</strong> 6.9K human-annotated (12 MLLMs, 211 annotators) + 20K graph-synthetic.<br/><strong>6 Classes:</strong> object (existence), spatial_relation, attribute, number, text (OCR), named_entities_fact.</p>
+                </div>
+                <div class="tax-card" style="padding:8px 10px;">
+                  <div style="font-size:11.4px; font-weight:700; color:#2d6a4f; margin-bottom:3px;">HALO (7B, 1-Pass) &bull; HalLoc (CVPR 2025)</div>
+                  <p style="font-size:10.8px; line-height:1.38;"><strong>Data:</strong> Reference-free span localization across Caption &amp; VQA.<br/><strong>4 Classes:</strong> object (31.4K), attribute (28.1K), relationship (19.4K), scene (4.5K) &rarr; Stage II constraints.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- COL 5: AUDITED DATASET + JSON SCHEMA -->
+          <div class="banner-col">
+            <div>
+              <div class="sub-h">Audited Stage-I Dataset (HalLoc, 0 Leak)</div>
+              <table style="font-size:10.8px;">
+                <thead><tr><th>Split</th><th>Total</th><th>Correct</th><th>Preserve</th><th>Images</th></tr></thead>
+                <tbody>
+                  <tr><td>Caption</td><td>57,876</td><td>28,938</td><td>28,938</td><td>15,544</td></tr>
+                  <tr><td>VQA</td><td>80,540</td><td>40,270</td><td>40,270</td><td>14,804</td></tr>
+                  <tr class="row-ref"><td><strong>Total</strong></td><td><strong>138,416</strong></td><td><strong>69,208</strong></td><td><strong>69,208</strong></td><td><strong>17,852 val</strong></td></tr>
+                </tbody>
+              </table>
+              <div class="sub-h" style="margin-top:6px;">4-Task Output JSON</div>
+              <div class="json-box" style="font-size:9.8px; line-height:1.32; padding:5px 8px;"><span class="jk">"decision"</span>: <span class="js">"correct"</span>,
+<span class="jk">"hallucinations"</span>: [{<span class="jk">"span"</span>: <span class="js">"blue"</span>,
+  <span class="jk">"category"</span>: <span class="js">"attribute"</span>, <span class="jk">"start"</span>: <span class="jn">2</span>, <span class="jk">"end"</span>: <span class="jn">6</span>, <span class="jk">"correction"</span>: <span class="js">"red"</span>}],
+<span class="jk">"corrected_text"</span>: <span class="js">"A red car beside a road."</span></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ROW 1 OF 3x2 GRID: 3 ARCHITECTURES ==================== -->
+    <div class="grid-row-3">
+
+      <!-- BOX 2A: ZINA-72B ARCHITECTURE -->
+      <section class="box">
+        <div class="box-hdr charcoal">2A. ZINA-72B Architecture (72 Billion, Two-Stage)</div>
+        <div class="box-body">
+          <div class="svg-wrap">
+            <svg viewBox="0 0 760 356" style="max-height:362px;">
+              <defs>
+                <marker id="arrD" markerWidth="11" markerHeight="9" refX="9" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+                  <path d="M0,0.5 L9,4.5 L0,8.5 z" fill="#574b3a"/>
+                </marker>
+              </defs>
+              <!-- Inputs -->
+              <rect x="20" y="6" width="220" height="46" rx="6" fill="#f6f3ed" stroke="#5c5346" stroke-width="1.5"/>
+              <text x="130" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2933">Image I</text>
+              <text x="130" y="42" text-anchor="middle" font-size="11" fill="#5c5346">Visual Input</text>
+
+              <rect x="270" y="6" width="220" height="46" rx="6" fill="#f6f3ed" stroke="#5c5346" stroke-width="1.5"/>
+              <text x="380" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2933">Candidate Text C</text>
+              <text x="380" y="42" text-anchor="middle" font-size="11" fill="#5c5346">Caption / VQA Response</text>
+
+              <rect x="520" y="6" width="220" height="46" rx="6" fill="#f6f3ed" stroke="#5c5346" stroke-dasharray="5,3" stroke-width="1.5"/>
+              <text x="630" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2933">Reference Caption R</text>
+              <text x="630" y="42" text-anchor="middle" font-size="11" fill="#5c5346">Required Ground Truth</text>
+
+              <line x1="130" y1="52" x2="130" y2="75" stroke="#574b3a" stroke-width="2" marker-end="url(#arrD)"/>
+              <line x1="380" y1="52" x2="380" y2="75" stroke="#574b3a" stroke-width="2" marker-end="url(#arrD)"/>
+              <line x1="630" y1="52" x2="630" y2="75" stroke="#574b3a" stroke-width="2" marker-end="url(#arrD)"/>
+
+              <!-- Pass 1 -->
+              <rect x="20" y="76" width="720" height="114" rx="8" fill="#faf8f4" stroke="#323f4b" stroke-width="1.6"/>
+              <text x="380" y="96" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2933">PASS 1: HALLUCINATION DETECTION (72B VLM)</text>
+
+              <rect x="40" y="108" width="195" height="70" rx="6" fill="#f3ede2" stroke="#c8bba6" stroke-width="1.3"/>
+              <text x="137" y="130" text-anchor="middle" font-size="12.5" font-weight="700" fill="#3d3326">Vision Encoder</text>
+              <text x="137" y="148" text-anchor="middle" font-size="10.8" fill="#574b3a">mmproj-Q8_0</text>
+              <text x="137" y="165" text-anchor="middle" font-size="10.5" fill="#6b5d4a">Visual Embeddings</text>
+
+              <line x1="235" y1="143" x2="279" y2="143" stroke="#574b3a" stroke-width="2" marker-end="url(#arrD)"/>
+
+              <rect x="280" y="108" width="230" height="70" rx="6" fill="#ebe2d3" stroke="#c2b39c" stroke-width="1.3"/>
+              <text x="395" y="130" text-anchor="middle" font-size="12.5" font-weight="700" fill="#3d3326">72B LLM Backbone</text>
+              <text x="395" y="148" text-anchor="middle" font-size="10.8" fill="#574b3a">IQ2_M GGUF (&gt;30 GB)</text>
+              <text x="395" y="165" text-anchor="middle" font-size="10.5" fill="#6b5d4a">Prompt_Detect</text>
+
+              <line x1="510" y1="143" x2="554" y2="143" stroke="#574b3a" stroke-width="2" marker-end="url(#arrD)"/>
+
+              <rect x="555" y="108" width="165" height="70" rx="6" fill="#e8e3da" stroke="#5c5346" stroke-width="1.2"/>
+              <text x="637" y="130" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2933">(word, tag) Pairs</text>
+              <text x="637" y="148" text-anchor="middle" font-size="10.8" fill="#323f4b">6 VisionHall</text>
+              <text x="637" y="165" text-anchor="middle" font-size="10.8" fill="#323f4b">Categories</text>
+
+              <line x1="380" y1="190" x2="380" y2="213" stroke="#574b3a" stroke-width="2.2" marker-end="url(#arrD)"/>
+
+              <!-- Pass 2 -->
+              <rect x="20" y="214" width="720" height="94" rx="8" fill="#faf8f4" stroke="#5c5346" stroke-width="1.6"/>
+              <text x="380" y="234" text-anchor="middle" font-size="12.5" font-weight="700" fill="#323f4b">PASS 2: SEPARATE EDITING CALL (72B VLM)</text>
+
+              <rect x="40" y="245" width="315" height="52" rx="6" fill="#f3ede2" stroke="#c8bba6" stroke-width="1.3"/>
+              <text x="197" y="268" text-anchor="middle" font-size="12.2" font-weight="700" fill="#3d3326">Prompt_Edit + Detected Tags</text>
+              <text x="197" y="286" text-anchor="middle" font-size="10.8" fill="#574b3a">Second Full 72B Forward Pass</text>
+
+              <line x1="355" y1="271" x2="404" y2="271" stroke="#574b3a" stroke-width="2" marker-end="url(#arrD)"/>
+
+              <rect x="405" y="245" width="315" height="52" rx="6" fill="#e8e3da" stroke="#5c5346" stroke-width="1.2"/>
+              <text x="562" y="268" text-anchor="middle" font-size="12.2" font-weight="700" fill="#1f2933">Edited Caption &amp; Tags</text>
+              <text x="562" y="286" text-anchor="middle" font-size="10.8" fill="#323f4b">pred_with_tags &amp; pred</text>
+
+              <!-- Bottleneck -->
+              <rect x="20" y="318" width="720" height="32" rx="5" fill="#f6f3ed" stroke="#d4ccc0"/>
+              <text x="380" y="338" text-anchor="middle" font-size="10.8" font-weight="600" fill="#1f2933">Limitations: 72B Size (~144+ GB 16-bit / &gt;30 GB IQ2_M) &bull; 2 Sequential Passes &bull; Requires Reference R &bull; No [start, end] Offsets</text>
+            </svg>
+          </div>
+          <div class="note-gray" style="font-size:11px; line-height:1.3;">
+            <strong>ZINA (CVPR 2026) &amp; Its Limitations:</strong> Trained on VisionHall (6.9K + 20K) across 6 classes (86.79% Seg F1 at 72B). <strong>Problems:</strong> requires ~144+ GB VRAM in 16-bit (&gt;30 GB quantized), 2x latency (two passes), a ground-truth reference (--ref), and lacks [start, end] offsets.
+          </div>
+        </div>
+      </section>
+
+      <!-- BOX 2B: STAGE I HALO ARCHITECTURE -->
+      <section class="box">
+        <div class="box-hdr">2B. Stage I Architecture: HALO Verifier (SFT + LN-DPO)</div>
+        <div class="box-body">
+          <div class="svg-wrap">
+            <svg viewBox="0 0 760 388" style="max-height:364px;">
+              <defs>
+                <marker id="arrG" markerWidth="11" markerHeight="9" refX="9" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+                  <path d="M0,0.5 L9,4.5 L0,8.5 z" fill="#2d6a4f"/>
+                </marker>
+              </defs>
+              <!-- Inputs -->
+              <rect x="20" y="6" width="350" height="46" rx="6" fill="#edf6f0" stroke="#3a7d5c" stroke-width="1.5"/>
+              <text x="195" y="25" text-anchor="middle" font-size="12.5" font-weight="700" fill="#143d2b">Image I + Candidate Text T (Reference-Free)</text>
+              <text x="195" y="42" text-anchor="middle" font-size="10.8" fill="#3a7d5c">Caption or VQA Question + Answer (No --ref)</text>
+
+              <rect x="390" y="6" width="350" height="46" rx="6" fill="#edf6f0" stroke="#3a7d5c" stroke-width="1.5"/>
+              <text x="565" y="25" text-anchor="middle" font-size="12.5" font-weight="700" fill="#143d2b">Two-Phase Supervision</text>
+              <text x="565" y="42" text-anchor="middle" font-size="10.5" fill="#323f4b">138.4K HalLoc (Phase 1) &rarr; 1,170 Pairs (Phase 2)</text>
+
+              <line x1="195" y1="52" x2="195" y2="73" stroke="#2d6a4f" stroke-width="2" marker-end="url(#arrG)"/>
+              <line x1="565" y1="52" x2="565" y2="73" stroke="#2d6a4f" stroke-width="2" marker-end="url(#arrG)"/>
+
+              <!-- Shared Backbone -->
+              <rect x="20" y="74" width="720" height="110" rx="8" fill="#f8fbff" stroke="#3a7d5c" stroke-width="1.6"/>
+              <text x="380" y="94" text-anchor="middle" font-size="12.2" font-weight="700" fill="#143d2b">SHARED 4-BIT NF4 VLM BACKBONE (Qwen2.5-VL-7B-Instruct, Frozen Base)</text>
+
+              <rect x="36" y="106" width="185" height="66" rx="6" fill="#3a7d5c"/>
+              <text x="128" y="127" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">ViT + Patch Merger</text>
+              <text x="128" y="144" text-anchor="middle" font-size="10.5" fill="#d6ebde">Dynamic Resolution</text>
+              <text x="128" y="160" text-anchor="middle" font-size="10.5" fill="#edf6f0">Visual Patch Tokens</text>
+
+              <line x1="221" y1="139" x2="259" y2="139" stroke="#2d6a4f" stroke-width="2" marker-end="url(#arrG)"/>
+
+              <rect x="260" y="106" width="235" height="66" rx="6" fill="#2d6a4f"/>
+              <text x="377" y="127" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">7B LLM Backbone</text>
+              <text x="377" y="144" text-anchor="middle" font-size="10.5" fill="#d6ebde">4-bit NF4 Double Quant</text>
+              <text x="377" y="160" text-anchor="middle" font-size="10.5" fill="#edf6f0">Cross-Modal Attention</text>
+
+              <line x1="495" y1="139" x2="533" y2="139" stroke="#2d6a4f" stroke-width="2" marker-end="url(#arrG)"/>
+
+              <rect x="534" y="106" width="190" height="66" rx="6" fill="#edf6f0" stroke="#3a7d5c" stroke-width="1.4"/>
+              <text x="629" y="127" text-anchor="middle" font-size="11.8" font-weight="700" fill="#143d2b">Phase 1: Unified SFT</text>
+              <text x="629" y="144" text-anchor="middle" font-size="10.5" fill="#3a7d5c">QLoRA (r=64, &alpha;=128)</text>
+              <text x="629" y="160" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2d6a4f">Anchor: cp2000</text>
+
+              <line x1="380" y1="184" x2="380" y2="205" stroke="#2d6a4f" stroke-width="2.2" marker-end="url(#arrG)"/>
+
+              <!-- Phase 2 LN-DPO -->
+              <rect x="20" y="204" width="720" height="98" rx="8" fill="#faf8f4" stroke="#3a7d5c" stroke-width="1.6"/>
+              <text x="380" y="223" text-anchor="middle" font-size="12.2" font-weight="700" fill="#143d2b">PHASE 2: DUAL-ADAPTER LN-DPO + NLL ALIGNMENT</text>
+
+              <rect x="36" y="234" width="210" height="58" rx="6" fill="#d6ebde" stroke="#8ab89d" stroke-width="1.3"/>
+              <text x="141" y="253" text-anchor="middle" font-size="11.8" font-weight="700" fill="#143d2b">Policy LoRA ("default")</text>
+              <text x="141" y="269" text-anchor="middle" font-size="10.5" fill="#2d6a4f">Trainable (lr=2e-6, 1 Ep)</text>
+              <text x="141" y="284" text-anchor="middle" font-size="10" fill="#2d6a4f">50% FP / 50% FN Guards</text>
+
+              <rect x="262" y="234" width="190" height="58" rx="6" fill="#5b7fa6"/>
+              <text x="357" y="253" text-anchor="middle" font-size="11.8" font-weight="700" fill="#ffffff">Ref LoRA ("ref")</text>
+              <text x="357" y="269" text-anchor="middle" font-size="10.5" fill="#f1f5f9">Frozen cp2000 Weights</text>
+              <text x="357" y="284" text-anchor="middle" font-size="10" fill="#e8e3da">KL Reference Policy</text>
+
+              <line x1="452" y1="263" x2="483" y2="263" stroke="#2d6a4f" stroke-width="2" marker-end="url(#arrG)"/>
+
+              <rect x="486" y="234" width="238" height="58" rx="6" fill="#d6ebde" stroke="#3a7d5c" stroke-width="1.4"/>
+              <text x="605" y="251" text-anchor="middle" font-size="11.2" font-weight="700" fill="#143d2b">Length-Normalized Objective</text>
+              <text x="605" y="269" text-anchor="middle" font-size="11" fill="#1f2933" style="font-family:'Times New Roman',Georgia,serif;"><tspan font-style="italic">&#8466;</tspan> = <tspan font-style="italic">&#8466;</tspan><tspan baseline-shift="sub" font-size="7.5">LN-DPO</tspan>(<tspan font-style="italic">&beta;</tspan>=1) + 0.5 <tspan font-style="italic">&#8466;</tspan><tspan baseline-shift="sub" font-size="7.5">NLL</tspan></text>
+              <text x="605" y="285" text-anchor="middle" font-size="10.4" fill="#2d6a4f" style="font-family:'Times New Roman',Georgia,serif;">log <tspan font-style="italic">&pi;</tspan>(<tspan font-style="italic">y</tspan>|<tspan font-style="italic">x</tspan>) = <tspan font-size="9.5">(1/|<tspan font-style="italic">y</tspan>|)</tspan> &Sigma; log <tspan font-style="italic">P</tspan>(<tspan font-style="italic">y</tspan><tspan baseline-shift="sub" font-size="7.4" font-style="italic">t</tspan>|<tspan font-style="italic">x</tspan>,<tspan font-style="italic">y</tspan><tspan baseline-shift="sub" font-size="7.4">&lt;<tspan font-style="italic">t</tspan></tspan>)</text>
+
+              <line x1="380" y1="302" x2="380" y2="320" stroke="#2d6a4f" stroke-width="2.2" marker-end="url(#arrG)"/>
+
+              <!-- 4-Point Output Container -->
+              <rect x="20" y="322" width="720" height="62" rx="7" fill="#edf6f0" stroke="#3a7d5c" stroke-width="1.5"/>
+              <text x="380" y="338" text-anchor="middle" font-size="11.2" font-weight="700" fill="#143d2b">SINGLE-PASS 4-TASK JSON OUTPUT</text>
+
+              <rect x="32" y="345" width="165" height="32" rx="5" fill="#3a7d5c"/>
+              <text x="114" y="359" text-anchor="middle" font-size="10.8" font-weight="700" fill="#ffffff">1. Decision</text>
+              <text x="114" y="371" text-anchor="middle" font-size="9.5" fill="#d6ebde">correct / preserve</text>
+
+              <rect x="209" y="345" width="165" height="32" rx="5" fill="#3a7d5c"/>
+              <text x="291" y="359" text-anchor="middle" font-size="10.8" font-weight="700" fill="#ffffff">2. Span Offsets</text>
+              <text x="291" y="371" text-anchor="middle" font-size="9.5" fill="#d6ebde">Exact [start, end]</text>
+
+              <rect x="386" y="345" width="165" height="32" rx="5" fill="#3a7d5c"/>
+              <text x="468" y="359" text-anchor="middle" font-size="10.8" font-weight="700" fill="#ffffff">3. 4-Class Category</text>
+              <text x="468" y="371" text-anchor="middle" font-size="9.5" fill="#d6ebde">Obj / Attr / Rel / Scene</text>
+
+              <rect x="563" y="345" width="165" height="32" rx="5" fill="#3a7d5c"/>
+              <text x="645" y="359" text-anchor="middle" font-size="10.8" font-weight="700" fill="#ffffff">4. Minimal Edit</text>
+              <text x="645" y="371" text-anchor="middle" font-size="9.5" fill="#d6ebde">corrected_text</text>
+            </svg>
+          </div>
+          <div class="note">
+            <strong>Rationale for Preference Optimization (LN-DPO):</strong> SFT alone exhibits a precision-recall trade-off (cp2000 Zero-Shot: 71.3% Clm R; Few-Shot: 78.7% P). LN-DPO reaches <strong>80.62% Clm F1</strong>.
+          </div>
+        </div>
+      </section>
+
+      <!-- BOX 2C: STAGE II HALO-GEN ARCHITECTURE -->
+      <section class="box">
+        <div class="box-hdr">2C. Stage II Architecture: HALO-Gen (Generative Faithfulness)</div>
+        <div class="box-body">
+          <div class="svg-wrap">
+            <svg viewBox="0 0 760 388" style="max-height:412px;">
+              <defs>
+                <marker id="arrT" markerWidth="11" markerHeight="9" refX="9" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+                  <path d="M0,0.5 L9,4.5 L0,8.5 z" fill="#2d6a4f"/>
+                </marker>
+              </defs>
+              <!-- Inputs -->
+              <rect x="20" y="6" width="350" height="46" rx="6" fill="#edf6f0" stroke="#3a7d5c" stroke-width="1.5"/>
+              <text x="195" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="#143d2b">Generative Text Prompt P</text>
+              <text x="195" y="42" text-anchor="middle" font-size="11" fill="#323f4b">Prescriptive Visual Constraints</text>
+
+              <rect x="390" y="6" width="350" height="46" rx="6" fill="#edf6f0" stroke="#3a7d5c" stroke-width="1.5"/>
+              <text x="565" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="#143d2b">Synthesized Image I<tspan baseline-shift="sub" font-size="9">gen</tspan></text>
+              <text x="565" y="42" text-anchor="middle" font-size="11" fill="#323f4b">Diffusion Output (SDXL / Flux)</text>
+
+              <line x1="195" y1="52" x2="195" y2="75" stroke="#2d6a4f" stroke-width="2" marker-end="url(#arrT)"/>
+              <line x1="565" y1="52" x2="565" y2="75" stroke="#2d6a4f" stroke-width="2" marker-end="url(#arrT)"/>
+
+              <!-- Supervision Pipeline -->
+              <rect x="20" y="76" width="720" height="98" rx="8" fill="#f8fbff" stroke="#3a7d5c" stroke-width="1.6"/>
+              <text x="380" y="96" text-anchor="middle" font-size="12.5" font-weight="700" fill="#143d2b">REVERSED SUPERVISION PIPELINE (PART A + PART B)</text>
+
+              <rect x="40" y="108" width="325" height="54" rx="6" fill="#3a7d5c"/>
+              <text x="202" y="130" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Part A: Reversed HalLoc-Caption</text>
+              <text x="202" y="148" text-anchor="middle" font-size="10.8" fill="#d6ebde">57.9K Pairs (Visible Contradiction Filter)</text>
+
+              <rect x="395" y="108" width="325" height="54" rx="6" fill="#f3ede2" stroke="#c8bba6" stroke-width="1.3"/>
+              <text x="557" y="130" text-anchor="middle" font-size="12" font-weight="700" fill="#3d3326">Part B: Real Diffusion Benchmarks</text>
+              <text x="557" y="148" text-anchor="middle" font-size="10.8" fill="#574b3a">RichHF-18K &bull; EvalMuse-40K &bull; GenEval</text>
+
+              <line x1="380" y1="174" x2="380" y2="197" stroke="#2d6a4f" stroke-width="2.2" marker-end="url(#arrT)"/>
+
+              <!-- Verifier -->
+              <rect x="20" y="198" width="720" height="102" rx="8" fill="#faf8f4" stroke="#3a7d5c" stroke-width="1.6"/>
+              <text x="380" y="218" text-anchor="middle" font-size="12.5" font-weight="700" fill="#143d2b">HALO-GEN CROSS-MODAL VERIFIER (7B)</text>
+
+              <rect x="40" y="230" width="315" height="56" rx="6" fill="#2d6a4f"/>
+              <text x="197" y="253" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">ViT + Patch Merger</text>
+              <text x="197" y="271" text-anchor="middle" font-size="10.8" fill="#d6ebde">Initialized from Stage-I cp2000</text>
+
+              <line x1="355" y1="258" x2="404" y2="258" stroke="#2d6a4f" stroke-width="2" marker-end="url(#arrT)"/>
+
+              <rect x="405" y="230" width="315" height="56" rx="6" fill="#d6ebde" stroke="#7fb093" stroke-width="1.3"/>
+              <text x="562" y="253" text-anchor="middle" font-size="12" font-weight="700" fill="#143d2b">Constraint Verification Head</text>
+              <text x="562" y="271" text-anchor="middle" font-size="10.8" fill="#2d6a4f">Obj &bull; Attr &bull; Rel &bull; Scene Grounding</text>
+
+              <line x1="380" y1="300" x2="380" y2="319" stroke="#2d6a4f" stroke-width="2.2" marker-end="url(#arrT)"/>
+
+              <!-- Output -->
+              <rect x="20" y="320" width="720" height="64" rx="7" fill="#edf6f0" stroke="#3a7d5c" stroke-width="1.5"/>
+              <text x="380" y="337" text-anchor="middle" font-size="11.2" font-weight="700" fill="#143d2b">SINGLE-PASS T2I FAITHFULNESS JSON OUTPUT</text>
+
+              <rect x="32" y="345" width="165" height="32" rx="5" fill="#3a7d5c"/>
+              <text x="114" y="359" text-anchor="middle" font-size="10.8" font-weight="700" fill="#ffffff">1. Verdict</text>
+              <text x="114" y="371" text-anchor="middle" font-size="9.5" fill="#d6ebde">faithful / violation</text>
+
+              <rect x="209" y="345" width="165" height="32" rx="5" fill="#3a7d5c"/>
+              <text x="291" y="359" text-anchor="middle" font-size="10.8" font-weight="700" fill="#ffffff">2. Prompt Spans</text>
+              <text x="291" y="371" text-anchor="middle" font-size="9.5" fill="#d6ebde">Violated phrases</text>
+
+              <rect x="386" y="345" width="165" height="32" rx="5" fill="#3a7d5c"/>
+              <text x="468" y="359" text-anchor="middle" font-size="10.8" font-weight="700" fill="#ffffff">3. 4-Class Category</text>
+              <text x="468" y="371" text-anchor="middle" font-size="9.5" fill="#d6ebde">Obj / Attr / Rel / Scene</text>
+
+              <rect x="563" y="345" width="165" height="32" rx="5" fill="#3a7d5c"/>
+              <text x="645" y="359" text-anchor="middle" font-size="10.8" font-weight="700" fill="#ffffff">4. Image Fix Guidance</text>
+              <text x="645" y="371" text-anchor="middle" font-size="9.5" fill="#d6ebde">Inpaint / re-gen target</text>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- ==================== ROW 2 OF 3x2 GRID: IN-DOMAIN, OUT-OF-DOMAIN, ROADMAP ==================== -->
+    <div class="grid-row-3">
+
+      <!-- BOX 3: IN-DOMAIN VALIDATION (FIRST) -->
+      <section class="box">
+        <div class="box-hdr">3. Stage I In-Domain Evaluation (HalLoc-val)</div>
+        <div class="box-body">
+          <div class="box-top">
+            <p style="font-size:11px; color:#5c5346; margin-bottom:2px;"><strong>SFT Checkpoint Sweep on HalLoc-val (17,852 items / 1,700 images):</strong></p>
+            <table style="font-size:10.4px;">
+              <thead>
+                <tr><th style="padding:3px 4px;">SFT Checkpoint</th><th style="padding:3px 4px;">Total Loss</th><th style="padding:3px 4px;">Caption Loss</th><th style="padding:3px 4px;">VQA Loss</th><th style="padding:3px 4px;">Rank</th></tr>
+              </thead>
+              <tbody>
+                <tr><td style="padding:2.2px 6px;">checkpoint-1000</td><td style="padding:2.2px 4px;">1.2746</td><td style="padding:2.2px 4px;">0.6857</td><td style="padding:2.2px 4px;">1.6474</td><td style="padding:2.2px 4px;">#9</td></tr>
+                <tr class="row-best"><td style="padding:2.2px 6px;">checkpoint-2000 (Anchor)</td><td style="padding:2.2px 4px;">1.1616</td><td style="padding:2.2px 4px;">0.6323</td><td style="padding:2.2px 4px;">1.4967</td><td style="padding:2.2px 4px;">#1</td></tr>
+                <tr><td style="padding:2.2px 6px;">checkpoint-3000</td><td style="padding:2.2px 4px;">1.1844</td><td style="padding:2.2px 4px;">0.6322</td><td style="padding:2.2px 4px;">1.5339</td><td style="padding:2.2px 4px;">#3</td></tr>
+                <tr><td style="padding:2.2px 6px;">checkpoint-4000</td><td style="padding:2.2px 4px;">1.1743</td><td style="padding:2.2px 4px;">0.6204</td><td style="padding:2.2px 4px;">1.5250</td><td style="padding:2.2px 4px;">#2</td></tr>
+                <tr><td style="padding:2.2px 6px;">checkpoint-5000</td><td style="padding:2.2px 4px;">1.2139</td><td style="padding:2.2px 4px;">0.6361</td><td style="padding:2.2px 4px;">1.5796</td><td style="padding:2.2px 4px;">#4</td></tr>
+                <tr><td style="padding:2.2px 6px;">checkpoint-6000</td><td style="padding:2.2px 4px;">1.2171</td><td style="padding:2.2px 4px;">0.6368</td><td style="padding:2.2px 4px;">1.5845</td><td style="padding:2.2px 4px;">#5</td></tr>
+                <tr><td style="padding:2.2px 6px;">checkpoint-7000</td><td style="padding:2.2px 4px;">1.2454</td><td style="padding:2.2px 4px;">0.6537</td><td style="padding:2.2px 4px;">1.6199</td><td style="padding:2.2px 4px;">#7</td></tr>
+                <tr><td style="padding:2.2px 6px;">checkpoint-8000</td><td style="padding:2.2px 4px;">1.2402</td><td style="padding:2.2px 4px;">0.6553</td><td style="padding:2.2px 4px;">1.6105</td><td style="padding:2.2px 4px;">#6</td></tr>
+                <tr><td style="padding:2.2px 6px;">checkpoint-8650 (Final)</td><td style="padding:2.2px 4px;">1.2456</td><td style="padding:2.2px 4px;">0.6584</td><td style="padding:2.2px 4px;">1.6173</td><td style="padding:2.2px 4px;">#8</td></tr>
+              </tbody>
+            </table>
+            <div class="sub-h" style="margin-top:6px;">In-Domain Checkpoint Analysis</div>
+            <ul>
+              <li><strong>Optimal Anchor Selection:</strong> <code>checkpoint-2000</code> achieves the lowest total validation loss (1.1616) and VQA loss (1.4967) across all 17,852 HalLoc-val items (1,700 images).</li>
+              <li><strong>Overfitting Beyond 2,000 Steps:</strong> Total validation loss rises steadily from <code>checkpoint-3000</code> (1.1844) to <code>checkpoint-8650</code> (1.2456), confirming early-checkpoint selection.</li>
+            </ul>
+          </div>
+          <div class="note">
+            <strong>Key Takeaway:</strong> <code>checkpoint-2000</code> is selected as the Stage I SFT anchor for all downstream preference alignment (LN-DPO) and out-of-domain evaluation.
+          </div>
+        </div>
+      </section>
+
+      <!-- BOX 4: OUT-OF-DOMAIN EVALUATION & ANALYSIS (SECOND) -->
+      <section class="box">
+        <div class="box-hdr">4. Stage I Out-of-Domain Evaluation: MHaluBench (400 Items)</div>
+        <div class="box-body">
+          <div class="box-top">
+            <p style="font-size:11.3px; color:#5c5346; margin-bottom:2px;"><strong>Benchmark Granularity:</strong> 400 items comprising 896 Segments decomposed into 1,465 Atomic Claims.</p>
+            <table>
+              <thead>
+                <tr><th>Model</th><th>Size</th><th>Seg P</th><th>Seg R</th><th>Seg MacF1</th><th>Clm P</th><th>Clm R</th><th>Clm MacF1</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Base Qwen2.5-VL-7B (Zero-Shot)</td><td>7B</td><td>97.0%</td><td>42.3%</td><td>59.59%</td><td>89.2%</td><td>46.6%</td><td>66.47%</td></tr>
+                <tr><td>Stage I Part 1: cp2000 (Zero-Shot)</td><td>7B</td><td>94.3%</td><td>73.1%</td><td>77.54%</td><td>88.7%</td><td>71.3%</td><td>79.04%</td></tr>
+                <tr><td>Stage I Part 1: cp2000 (Few-Shot)</td><td>7B</td><td>88.1%</td><td>82.4%</td><td>78.06%</td><td>78.7%</td><td>84.7%</td><td>78.36%</td></tr>
+                <tr class="row-best"><td>Stage I Part 2: LN-DPO</td><td>7B</td><td>91.1%</td><td>78.6%</td><td>78.51%</td><td>84.3%</td><td>80.2%</td><td>80.62%</td></tr>
+                <tr class="row-ref"><td>ZINA-72B (72B, 2-Stage)</td><td>72B</td><td>93.5%</td><td>89.1%</td><td>86.79%</td><td>89.8%</td><td>84.2%</td><td>85.87%</td></tr>
+              </tbody>
+            </table>
+
+            <div class="sub-h" style="margin-top:8px;">Analysis</div>
+            <ul>
+              <li style="font-size:12px; line-height:1.45; margin-bottom:8px;"><strong>Gain Over Base 7B:</strong> LN-DPO raises Segment Macro F1 by +18.92 pts (59.59% &rarr; 78.51%) and Claim Macro F1 by +14.15 pts (66.47% &rarr; 80.62%).</li>
+              <li style="font-size:12px; line-height:1.45; margin-bottom:8px;"><strong>Fixing SFT Imbalance:</strong> Zero-Shot SFT misses true errors (71.3% Clm R), while Few-Shot SFT over-flags (78.7% Clm P); LN-DPO balances both (84.3% P, 80.2% R).</li>
+              <li style="font-size:12px; line-height:1.45; margin-bottom:4px;"><strong>Efficiency vs. ZINA-72B:</strong> Keeps 93.9% of ZINA-72B's Claim F1 (80.62% vs. 85.87%) at 1/10th the size (7B vs. 72B), in 1 pass, with no reference caption.</li>
+            </ul>
+          </div>
+          <div class="note">
+            <strong>Key Takeaway:</strong> Single-pass 7B LN-DPO closes most of the gap to 72B two-stage models while delivering span localization, categories, and minimal edits.
+          </div>
+        </div>
+      </section>
+
+      <!-- BOX 5: PHASE II ROADMAP & REFERENCES -->
+      <section class="box">
+        <div class="box-hdr">5. Phase II Research Roadmap &amp; References</div>
+        <div class="box-body" style="gap:6px;">
+          <div class="box-top" style="gap:4px;">
+            <div class="sub-h">Proposed Phase II Extensions</div>
+            <ul style="margin-bottom:4px;">
+              <li style="font-size:12.2px; line-height:1.42; margin-bottom:7px;"><strong>Stage I High-Res Scaling:</strong> Expand 3-source LN-DPO (3K pairs) with higher max_pixels (7B) to cut OCR misses.</li>
+              <li style="font-size:12.2px; line-height:1.42; margin-bottom:7px;"><strong>Stage II (Part A) - Reversed Supervision:</strong> Train on 57,876 HalLoc-Caption pairs (visible contradictions) from cp2000.</li>
+              <li style="font-size:12.2px; line-height:1.42; margin-bottom:7px;"><strong>Stage II (Part B) - Diffusion Benchmarks:</strong> Evaluate on RichHF-18K, EvalMuse-40K, and GenEval vs. TIFA and DSG.</li>
+              <li style="font-size:12.2px; line-height:1.42; margin-bottom:7px;"><strong>Closed-Loop Image Repair:</strong> Feed HALO-Gen's Image Fix Guidance JSON into diffusion inpainting for re-generation.</li>
+              <li style="font-size:12.2px; line-height:1.42; margin-bottom:4px;"><strong>Hierarchical Video Grounding:</strong> Extend span localization to the 15s subclip and combined-video summary dataset.</li>
+            </ul>
+
+            <div class="sub-h" style="margin-top:6px;">Key References</div>
+            <ol style="font-size:11.5px; line-height:1.4;">
+              <li style="margin-bottom:5px;"><strong>ZINA:</strong> Wada et al., <em>ZINA: Multimodal Fine-grained Hallucination Detection &amp; Editing</em>, CVPR 2026.</li>
+              <li style="margin-bottom:5px;"><strong>HalLoc:</strong> Park et al., <em>HalLoc: Token-level Localization of Hallucinations for VLMs</em>, CVPR 2025.</li>
+              <li style="margin-bottom:5px;"><strong>MHaluBench:</strong> Chen et al., <em>Unified Hallucination Detection for MLLMs</em>, ACL 2024.</li>
+              <li style="margin-bottom:5px;">Bai et al., <em>Qwen2.5-VL</em> (2025); Rafailov et al., <em>Direct Preference Optimization (DPO)</em>, NeurIPS 2023.</li>
+              <li style="margin-bottom:2px;">Cho et al., <em>Davidsonian Scene Graph (DSG)</em>, ICLR 2024; Liang et al., <em>RichHF-18K</em>, CVPR 2024.</li>
+            </ol>
+          </div>
+          <div class="note" style="font-size:11.3px; padding:6px 9px; margin-top:auto;">
+            <strong>Conclusion:</strong> HALO achieves <strong>80.62% Claim F1</strong> at <strong>1/10th</strong> ZINA-72B's size in one pass, establishing the foundation for generative faithfulness.
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+  </div>
+</div>
+</body>
+</html>

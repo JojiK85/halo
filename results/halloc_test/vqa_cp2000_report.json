@@ -1,0 +1,251 @@
+{
+  "evaluation_version": "HALO-Qwen",
+  "adapter_dir": "/mnt/rpp_disk/joji/checkpoints_unified_full/checkpoint-2000",
+  "base_model": "/mnt/rpp_disk/joji/models/Qwen2.5-VL-7B-Instruct",
+  "test_records_evaluated": 10082,
+  "test_files_status": {
+    "caption_file_present": true,
+    "caption_file_records": 6546,
+    "vqa_file_present": true,
+    "vqa_file_records": 10082,
+    "all_required_files_present": true
+  },
+  "test_set_accounting": {
+    "caption": null,
+    "vqa": {
+      "file_present": true,
+      "file_path": "/mnt/rpp_disk/joji/dataset/HalLoc/repair_format_v3/vqa_test_repair.jsonl",
+      "total_file_records": 10082,
+      "expected_records": 10082,
+      "evaluated_records": 10082,
+      "skipped_records_count": 0,
+      "skipped_records_details": [],
+      "valid_decisions_count": 10082,
+      "fully_valid_predictions_count": 10082,
+      "predictions_with_malformed_spans_count": 0,
+      "invalid_predictions_count": 0,
+      "is_complete_official_test_set": true,
+      "accounting_status": "COMPLETE_OFFICIAL_TEST_SET"
+    },
+    "combined": {
+      "expected_records": 10082,
+      "evaluated_records": 10082,
+      "skipped_records_count": 0,
+      "valid_decisions_count": 10082,
+      "fully_valid_predictions_count": 10082,
+      "invalid_predictions_count": 0,
+      "is_complete_official_test_set": true,
+      "accounting_status": "COMPLETE_OFFICIAL_TEST_SET"
+    }
+  },
+  "caption_results": null,
+  "vqa_results": {
+    "hallucination_detection": {
+      "strict_accuracy": 86.16,
+      "valid_only_accuracy": 86.16,
+      "precision": 94.62,
+      "recall": 76.69,
+      "f1": 84.72,
+      "true_positives": 3866,
+      "false_positives": 220,
+      "false_negatives": 1175,
+      "true_negatives": 4821,
+      "valid_decisions_count": 10082,
+      "fully_valid_predictions_count": 10082,
+      "predictions_with_malformed_spans_count": 0,
+      "invalid_predictions_count": 0,
+      "invalid_on_correct_count": 0,
+      "invalid_on_preserve_count": 0,
+      "total_evaluated": 10082,
+      "valid_decisions_rate": 100.0
+    },
+    "fine_grained_classification": {
+      "per_category": {
+        "object": {
+          "precision": 73.68,
+          "recall": 59.33,
+          "f1": 65.73,
+          "support": 1500,
+          "status": "ACTIVE"
+        },
+        "attribute": {
+          "precision": 95.9,
+          "recall": 79.69,
+          "f1": 87.05,
+          "support": 1615,
+          "status": "ACTIVE"
+        },
+        "relationship": {
+          "precision": 83.13,
+          "recall": 64.38,
+          "f1": 72.56,
+          "support": 1600,
+          "status": "ACTIVE"
+        },
+        "scene": {
+          "precision": 97.98,
+          "recall": 89.26,
+          "f1": 93.42,
+          "support": 326,
+          "status": "ACTIVE"
+        }
+      },
+      "macro_f1": 79.69,
+      "micro_f1": 76.65,
+      "total_malformed_spans_rejected": 0,
+      "matching_strategy": "optimal",
+      "matching_iou_threshold": 0.5
+    },
+    "span_localization": {
+      "exact_match": {
+        "precision": 85.24,
+        "recall": 69.09,
+        "f1": 76.32,
+        "true_positives": 3483,
+        "false_positives": 603,
+        "false_negatives": 1558
+      },
+      "iou_50": {
+        "pure_localization": {
+          "precision": 94.62,
+          "recall": 76.69,
+          "f1": 84.72,
+          "true_positives": 3866,
+          "false_positives": 220,
+          "false_negatives": 1175
+        },
+        "joint_localization_and_classification": {
+          "precision": 85.61,
+          "recall": 69.39,
+          "f1": 76.65,
+          "true_positives": 3498,
+          "false_positives": 588,
+          "false_negatives": 1543
+        },
+        "error_breakdown": {
+          "localization_match_category_mismatch": 368,
+          "pure_localization_false_positives": 220,
+          "malformed_spans_rejected": 0,
+          "omissions_false_negatives": 1175
+        },
+        "matching_strategy": "optimal"
+      }
+    },
+    "correction_quality": {
+      "correction_exact_match": 56.5,
+      "mean_character_similarity": 64.21,
+      "evaluated_records": 5041,
+      "research_caveat": "Metrics reflect character-for-character textual agreement with HalLoc human candidate repairs."
+    },
+    "preservation_fidelity": {
+      "preservation_accuracy": 95.64,
+      "preserved_correctly": 4821,
+      "total_preserve_records": 5041
+    }
+  },
+  "combined_joint_results": {
+    "hallucination_detection": {
+      "strict_accuracy": 86.16,
+      "valid_only_accuracy": 86.16,
+      "precision": 94.62,
+      "recall": 76.69,
+      "f1": 84.72,
+      "true_positives": 3866,
+      "false_positives": 220,
+      "false_negatives": 1175,
+      "true_negatives": 4821,
+      "valid_decisions_count": 10082,
+      "fully_valid_predictions_count": 10082,
+      "predictions_with_malformed_spans_count": 0,
+      "invalid_predictions_count": 0,
+      "invalid_on_correct_count": 0,
+      "invalid_on_preserve_count": 0,
+      "total_evaluated": 10082,
+      "valid_decisions_rate": 100.0
+    },
+    "fine_grained_classification": {
+      "per_category": {
+        "object": {
+          "precision": 73.68,
+          "recall": 59.33,
+          "f1": 65.73,
+          "support": 1500,
+          "status": "ACTIVE"
+        },
+        "attribute": {
+          "precision": 95.9,
+          "recall": 79.69,
+          "f1": 87.05,
+          "support": 1615,
+          "status": "ACTIVE"
+        },
+        "relationship": {
+          "precision": 83.13,
+          "recall": 64.38,
+          "f1": 72.56,
+          "support": 1600,
+          "status": "ACTIVE"
+        },
+        "scene": {
+          "precision": 97.98,
+          "recall": 89.26,
+          "f1": 93.42,
+          "support": 326,
+          "status": "ACTIVE"
+        }
+      },
+      "macro_f1": 79.69,
+      "micro_f1": 76.65,
+      "total_malformed_spans_rejected": 0,
+      "matching_strategy": "optimal",
+      "matching_iou_threshold": 0.5
+    },
+    "span_localization": {
+      "exact_match": {
+        "precision": 85.24,
+        "recall": 69.09,
+        "f1": 76.32,
+        "true_positives": 3483,
+        "false_positives": 603,
+        "false_negatives": 1558
+      },
+      "iou_50": {
+        "pure_localization": {
+          "precision": 94.62,
+          "recall": 76.69,
+          "f1": 84.72,
+          "true_positives": 3866,
+          "false_positives": 220,
+          "false_negatives": 1175
+        },
+        "joint_localization_and_classification": {
+          "precision": 85.61,
+          "recall": 69.39,
+          "f1": 76.65,
+          "true_positives": 3498,
+          "false_positives": 588,
+          "false_negatives": 1543
+        },
+        "error_breakdown": {
+          "localization_match_category_mismatch": 368,
+          "pure_localization_false_positives": 220,
+          "malformed_spans_rejected": 0,
+          "omissions_false_negatives": 1175
+        },
+        "matching_strategy": "optimal"
+      }
+    },
+    "correction_quality": {
+      "correction_exact_match": 56.5,
+      "mean_character_similarity": 64.21,
+      "evaluated_records": 5041,
+      "research_caveat": "Metrics reflect character-for-character textual agreement with HalLoc human candidate repairs."
+    },
+    "preservation_fidelity": {
+      "preservation_accuracy": 95.64,
+      "preserved_correctly": 4821,
+      "total_preserve_records": 5041
+    }
+  },
+  "raw_predictions_path": "/mnt/rpp_disk/joji/results/halloc_test_cp2000_vqa/raw_predictions_test.jsonl"
+}

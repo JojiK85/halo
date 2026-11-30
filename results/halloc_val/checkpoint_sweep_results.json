@@ -1,0 +1,76 @@
+{
+  "best": {
+    "checkpoint": "checkpoint-2000",
+    "total_loss": 1.1616170496289409,
+    "caption_loss": 0.6322986448086755,
+    "vqa_loss": 1.4966777303238035
+  },
+  "leaderboard": [
+    {
+      "checkpoint": "checkpoint-2000",
+      "total_loss": 1.1616170496289409,
+      "caption_loss": 0.6322986448086755,
+      "vqa_loss": 1.4966777303238035
+    },
+    {
+      "checkpoint": "checkpoint-4000",
+      "total_loss": 1.1743177604476966,
+      "caption_loss": 0.6203734252967931,
+      "vqa_loss": 1.5249667541582943
+    },
+    {
+      "checkpoint": "checkpoint-3000",
+      "total_loss": 1.1843990410356517,
+      "caption_loss": 0.6322207741094807,
+      "vqa_loss": 1.5339301064517792
+    },
+    {
+      "checkpoint": "checkpoint-5000",
+      "total_loss": 1.2138831504841183,
+      "caption_loss": 0.6361126188016524,
+      "vqa_loss": 1.5796142224968024,
+      "peak_vram_gb": 9.67
+    },
+    {
+      "checkpoint": "checkpoint-6000",
+      "total_loss": 1.2171176450367522,
+      "caption_loss": 0.6367521934986459,
+      "vqa_loss": 1.5844913117623007,
+      "peak_vram_gb": 16.84
+    },
+    {
+      "checkpoint": "checkpoint-8000",
+      "total_loss": 1.2402265170071989,
+      "caption_loss": 0.6553386833561811,
+      "vqa_loss": 1.6104628698122707,
+      "peak_vram_gb": 16.27
+    },
+    {
+      "checkpoint": "checkpoint-7000",
+      "total_loss": 1.2453509943550167,
+      "caption_loss": 0.6536705526227207,
+      "vqa_loss": 1.619887095414977,
+      "peak_vram_gb": 16.27
+    },
+    {
+      "checkpoint": "checkpoint-8650",
+      "total_loss": 1.2455858737622612,
+      "caption_loss": 0.6584075226841463,
+      "vqa_loss": 1.6172721333177458,
+      "peak_vram_gb": 16.27
+    },
+    {
+      "checkpoint": "best_adapter_unified_full",
+      "total_loss": 1.2455858737622612,
+      "caption_loss": 0.6584075226841463,
+      "vqa_loss": 1.6172721333177458,
+      "peak_vram_gb": 16.27
+    },
+    {
+      "checkpoint": "checkpoint-1000",
+      "total_loss": 1.2746295603987563,
+      "caption_loss": 0.6856630669939036,
+      "vqa_loss": 1.647447721244126
+    }
+  ]
+}

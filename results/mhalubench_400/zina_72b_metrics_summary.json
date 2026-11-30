@@ -1,0 +1,74 @@
+{
+  "model": "/tmp/model/zina-72b.i1-IQ2_M.gguf",
+  "mmproj": "/tmp/model/zina-72b.mmproj-Q8_0.gguf",
+  "dataset": "openkg/MHaluBench (image-to-text: image-caption + vqa)",
+  "num_items": 400,
+  "level": "both",
+  "mode": "detect-only",
+  "comparison_with_paper": {
+    "segment_level": {
+      "paper_target_mac_f1": 85.80,
+      "our_mac_f1": 86.78,
+      "paper_target_acc": 86.05,
+      "our_acc": 88.28
+    },
+    "claim_level": {
+      "paper_target_mac_f1": 83.07,
+      "our_mac_f1": 85.87,
+      "paper_target_acc": 83.07,
+      "our_acc": 85.94
+    }
+  },
+  "metrics": {
+    "segment_level": {
+      "hallucinatory": {
+        "P": 93.49,
+        "R": 89.07,
+        "F1": 91.23
+      },
+      "non_hallucinatory": {
+        "P": 78.53,
+        "R": 86.57,
+        "F1": 82.33
+      },
+      "average": {
+        "Acc": 88.28,
+        "P": 86.01,
+        "R": 87.82,
+        "Mac_F1": 86.78
+      },
+      "counts": {
+        "total": 896,
+        "tp": 546,
+        "fp": 38,
+        "fn": 67,
+        "tn": 245
+      }
+    },
+    "claim_level": {
+      "hallucinatory": {
+        "P": 89.75,
+        "R": 84.22,
+        "F1": 86.92
+      },
+      "non_hallucinatory": {
+        "P": 81.82,
+        "R": 88.07,
+        "F1": 84.83
+      },
+      "average": {
+        "Acc": 85.94,
+        "P": 85.78,
+        "R": 86.15,
+        "Mac_F1": 85.87
+      },
+      "counts": {
+        "total": 1465,
+        "tp": 683,
+        "fp": 78,
+        "fn": 128,
+        "tn": 576
+      }
+    }
+  }
+}
