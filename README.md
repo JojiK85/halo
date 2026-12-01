@@ -105,14 +105,10 @@ git_halo/
 
 ---
 
-## Pushing to GitHub
+## Key References
 
-```powershell
-cd C:\Users\kandu\Desktop\btp\git_halo
-git init
-git add .
-git commit -m "Add HALO Stage I code, checkpoint sweep, MHaluBench results, README, and poster"
-git branch -M main
-git remote add origin https://github.com/JojiK85/halo.git
-git push -u origin main
-```
+1. **ZINA:** Wada et al., *ZINA: Multimodal Fine-grained Hallucination Detection & Editing*, CVPR 2026.
+2. **HalLoc:** Park et al., *HalLoc: Token-level Localization of Hallucinations for VLMs*, CVPR 2025.
+3. **MHaluBench:** Chen et al., *Unified Hallucination Detection for MLLMs*, ACL 2024.
+4. Bai et al., *Qwen2.5-VL* (2025); Rafailov et al., *Direct Preference Optimization (DPO)*, NeurIPS 2023.
+5. Cho et al., *Davidsonian Scene Graph (DSG)*, ICLR 2024; Liang et al., *RichHF-18K*, CVPR 2024.

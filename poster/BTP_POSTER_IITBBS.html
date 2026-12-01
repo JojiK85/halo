@@ -15,12 +15,11 @@
     padding: 0;
     -webkit-print-color-adjust: exact !important;
     print-color-adjust: exact !important;
-    color-adjust: exact !important;
   }
   body {
     font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-    background: #d6d3cd;
-    color: #1f2933;
+    background: #e8ecf5;
+    color: #263050;
     display: flex;
     justify-content: center;
     padding: 16px;
@@ -32,8 +31,8 @@
   .poster {
     width: 2520px;
     height: 1260px;
-    background: #f3f6fa;
-    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.16);
+    background: #f4f6fb;
+    box-shadow: 0 12px 36px rgba(31, 42, 92, 0.16);
     display: flex;
     flex-direction: column;
     overflow: hidden;
@@ -42,10 +41,10 @@
   /* MINIMALIST LIGHT HEADER */
   .header {
     background: #ffffff;
-    color: #1f2933;
+    color: #263050;
     padding: 12px 30px;
-    border-top: 8px solid #3a7d5c;
-    border-bottom: 2px solid #d4ccc0;
+    border-top: 8px solid #5766c0;
+    border-bottom: 2px solid #d3daef;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -57,16 +56,16 @@
   .header h1 {
     font-size: 25.5px;
     font-weight: 800;
-    color: #143d2b;
+    color: #1f2a5c;
     line-height: 1.18;
     letter-spacing: -0.3px;
     margin-bottom: 6px;
   }
   .header-meta {
     font-size: 14.5px;
-    color: #5c5346;
+    color: #55607e;
   }
-  .header-meta strong { color: #1f2933; font-weight: 700; }
+  .header-meta strong { color: #263050; font-weight: 700; }
 
   .header-right {
     display: flex;
@@ -77,25 +76,25 @@
   .inst-block {
     text-align: right;
     padding-right: 16px;
-    border-right: 2px solid #e8e3da;
+    border-right: 2px solid #dde3f3;
   }
   .inst-block .uni {
     font-size: 17px;
     font-weight: 800;
-    color: #3a7d5c;
+    color: #236b47;
   }
   .inst-block .dept {
     font-size: 12.5px;
-    color: #5c5346;
+    color: #55607e;
     line-height: 1.3;
   }
   .qr-box {
     width: 66px;
     height: 66px;
-    border: 2px solid #3a7d5c;
+    border: 2px solid #5766c0;
     border-radius: 6px;
-    background: #f8fbff;
-    color: #143d2b;
+    background: #f7f8fd;
+    color: #1f2a5c;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -110,7 +109,7 @@
     flex: 1;
     padding: 12px 16px;
     display: grid;
-    grid-template-rows: 232px 474px 404px;
+    grid-template-rows: 242px 464px 404px;
     gap: 10px;
     min-height: 0;
   }
@@ -128,7 +127,7 @@
     justify-content: flex-start;
     gap: 8px;
     padding-right: 14px;
-    border-right: 1px solid #e8e3da;
+    border-right: 1px solid #dde3f3;
     min-height: 0;
   }
   .banner-col p, .banner-col li {
@@ -152,7 +151,7 @@
   /* CLEAN SECTION BOXES */
   .box {
     background: #ffffff;
-    border: 1.5px solid #d4ccc0;
+    border: 1.5px solid #d3daef;
     border-radius: 8px;
     display: flex;
     flex-direction: column;
@@ -160,19 +159,30 @@
     min-height: 0;
   }
   .box-hdr {
-    background: #3a7d5c;
-    color: #ffffff;
+    background: #dfe5f7;
+    color: #1f2a5c;
     font-size: 14px;
     font-weight: 700;
     padding: 6px 14px;
     letter-spacing: 0.2px;
     flex-shrink: 0;
+    border-bottom: 1.5px solid #b4c0ea;
   }
   .box-hdr.charcoal {
-    background: #f0eae0;
-    color: #3d3326;
-    border-bottom: 1.5px solid #cbbda8;
+    background: #e4ecf8;
+    color: #1f2a5c;
+    border-bottom: 1.5px solid #b4c0ea;
   }
+  /* Subtle per-section tints (colour only) */
+  .main-stack > .box { border-color: #e3d4ad; }
+  .main-stack > .box .box-hdr { background: #f6ecd6; color: #5e4410; border-bottom: 1.5px solid #e3cd9c; }
+  .grid-row-3 .box:nth-child(1) { border-color: #bcd6ec; }
+  .grid-row-3 .box:nth-child(1) .box-hdr { background: #dcebf7; color: #17466b; border-bottom: 1.5px solid #a9cbe6; }
+  .grid-row-3 .box:nth-child(2) { border-color: #c4cdef; }
+  .grid-row-3 .box:nth-child(2) .box-hdr { background: #dfe5f7; color: #1f2a5c; border-bottom: 1.5px solid #b4c0ea; }
+  .grid-row-3 .box:nth-child(3) { border-color: #b9dfda; }
+  .grid-row-3 .box:nth-child(3) .box-hdr { background: #d9f0ec; color: #0d4a45; border-bottom: 1.5px solid #a3d6cf; }
+
   .box-body {
     padding: 8px 12px;
     flex: 1;
@@ -210,8 +220,8 @@
   .sub-h {
     font-size: 12px;
     font-weight: 700;
-    color: #2d6a4f;
-    border-bottom: 1.5px solid #cbd5e1;
+    color: #3b4a9e;
+    border-bottom: 1.5px solid #b4c0ea;
     padding-bottom: 2px;
     margin-bottom: 4px;
     text-transform: uppercase;
@@ -221,10 +231,10 @@
   p, li {
     font-size: 11.8px;
     line-height: 1.35;
-    color: #27333f;
+    color: #2b3350;
     font-weight: 400;
   }
-  strong { font-weight: 700; color: #143d2b; }
+  strong { font-weight: 700; color: #1f2a5c; }
   ul, ol {
     padding-left: 16px;
     margin-top: 2px;
@@ -233,29 +243,29 @@
   code {
     font-family: "Consolas", monospace;
     font-size: 11px;
-    color: #2d6a4f;
+    color: #3b4a9e;
   }
 
   .note {
-    background: #edf6f0;
-    border: 1px solid #b7d7c5;
-    border-left: 4px solid #3a7d5c;
+    background: #eef1fb;
+    border: 1px solid #cbd3ee;
+    border-left: 4px solid #5766c0;
     padding: 5px 9px;
     border-radius: 4px;
     font-size: 11.4px;
     line-height: 1.32;
-    color: #1f2933;
+    color: #263050;
     flex-shrink: 0;
   }
   .note-gray {
-    background: #f6f3ed;
-    border: 1px solid #d6cfc4;
-    border-left: 4px solid #b8aa96;
+    background: #f6f7fb;
+    border: 1px solid #d3daef;
+    border-left: 4px solid #9aa7d6;
     padding: 5px 9px;
     border-radius: 4px;
     font-size: 11.4px;
     line-height: 1.32;
-    color: #1f2933;
+    color: #263050;
     flex-shrink: 0;
   }
 
@@ -266,35 +276,40 @@
     font-size: 11.3px;
   }
   th {
-    background: #3a7d5c;
-    color: #ffffff;
+    background: #dfe5f7;
+    color: #1f2a5c;
     font-weight: 700;
     padding: 4px 4px;
     text-align: center;
+    border-bottom: 1.5px solid #aebbe6;
   }
   th:first-child, td:first-child { text-align: left; padding-left: 6px; }
   td {
     padding: 3.5px 4px;
-    border-bottom: 1px solid #e8e3da;
+    border-bottom: 1px solid #e0e5f3;
     text-align: center;
     font-weight: 400;
+    color: #2b3350;
   }
-  tr.row-ref { background: #f0f4f1; font-weight: 600; }
-  tr.row-best { background: #d6ebde; font-weight: 700; color: #143d2b; }
+  tbody tr:nth-child(even) { background: #f7f8fd; }
+  tbody tr.row-ref { background: #eceffa; font-weight: 600; }
+  tbody tr.row-best { background: #fbecc9; font-weight: 700; color: #5a3b00; }
+  tbody tr.row-best td { color: #5a3b00; }
 
   .json-box {
-    background: #1f2933;
-    color: #f5f7fa;
+    background: #f1f4fc;
+    color: #2b3350;
     font-family: "Consolas", monospace;
     font-size: 10.8px;
     line-height: 1.35;
     padding: 7px 10px;
     border-radius: 5px;
     white-space: pre-wrap;
+    box-shadow: inset 0 0 0 1px #cbd3ee;
   }
-  .jk { color: #2d6a4f; }
-  .js { color: #f5f7fa; }
-  .jn { color: #d4ccc0; }
+  .jk { color: #3b4a9e; }
+  .js { color: #0d7a6b; }
+  .jn { color: #b4580a; }
 
   .split-2 {
     display: grid;
@@ -303,14 +318,14 @@
   }
 
   .tax-card {
-    border: 1px solid #cbd5e1;
+    border: 1px solid #b4c0ea;
     border-radius: 5px;
     padding: 6px 8px;
-    background: #f8fbff;
+    background: #f8f9fe;
   }
   .tax-card.gray {
-    border-color: #d6cfc4;
-    background: #faf8f4;
+    border-color: #d3daef;
+    background: #f8f9fc;
   }
 
   @media print {
@@ -336,7 +351,15 @@
         <div class="uni">IIT Bhubaneswar</div>
         <div class="dept">Department of Computer Science and Engineering,<br/>School of Electrical &amp; Computer Sciences (SECS)</div>
       </div>
-      <div class="qr-box">QR CODE<br/>GitHub</div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:3px;"><div class="qr-box" style="width:62px; height:62px; padding:2px; background:#ffffff;" title="https://github.com/JojiK85/halo"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="56" height="56" viewBox="0 0 25 25">
+	<!-- Created with https://api.qrserver.com (QR Code API, see goQR.me/api for information) -->
+	<title>QR Code</title>
+	<desc>https://github.com/JojiK85/halo</desc>
+	<rect style="fill:rgb(255, 255, 255);fill-opacity:1" x="0" y="0" width="25" height="25" />
+	<g id="elements">
+		<path style="fill:rgb(0, 0, 0)" d="M 0,0 l 1,0 0,1 -1,0 z M 1,0 l 1,0 0,1 -1,0 z M 2,0 l 1,0 0,1 -1,0 z M 3,0 l 1,0 0,1 -1,0 z M 4,0 l 1,0 0,1 -1,0 z M 5,0 l 1,0 0,1 -1,0 z M 6,0 l 1,0 0,1 -1,0 z M 11,0 l 1,0 0,1 -1,0 z M 13,0 l 1,0 0,1 -1,0 z M 16,0 l 1,0 0,1 -1,0 z M 18,0 l 1,0 0,1 -1,0 z M 19,0 l 1,0 0,1 -1,0 z M 20,0 l 1,0 0,1 -1,0 z M 21,0 l 1,0 0,1 -1,0 z M 22,0 l 1,0 0,1 -1,0 z M 23,0 l 1,0 0,1 -1,0 z M 24,0 l 1,0 0,1 -1,0 z M 0,1 l 1,0 0,1 -1,0 z M 6,1 l 1,0 0,1 -1,0 z M 8,1 l 1,0 0,1 -1,0 z M 9,1 l 1,0 0,1 -1,0 z M 10,1 l 1,0 0,1 -1,0 z M 14,1 l 1,0 0,1 -1,0 z M 15,1 l 1,0 0,1 -1,0 z M 16,1 l 1,0 0,1 -1,0 z M 18,1 l 1,0 0,1 -1,0 z M 24,1 l 1,0 0,1 -1,0 z M 0,2 l 1,0 0,1 -1,0 z M 2,2 l 1,0 0,1 -1,0 z M 3,2 l 1,0 0,1 -1,0 z M 4,2 l 1,0 0,1 -1,0 z M 6,2 l 1,0 0,1 -1,0 z M 9,2 l 1,0 0,1 -1,0 z M 12,2 l 1,0 0,1 -1,0 z M 14,2 l 1,0 0,1 -1,0 z M 16,2 l 1,0 0,1 -1,0 z M 18,2 l 1,0 0,1 -1,0 z M 20,2 l 1,0 0,1 -1,0 z M 21,2 l 1,0 0,1 -1,0 z M 22,2 l 1,0 0,1 -1,0 z M 24,2 l 1,0 0,1 -1,0 z M 0,3 l 1,0 0,1 -1,0 z M 2,3 l 1,0 0,1 -1,0 z M 3,3 l 1,0 0,1 -1,0 z M 4,3 l 1,0 0,1 -1,0 z M 6,3 l 1,0 0,1 -1,0 z M 8,3 l 1,0 0,1 -1,0 z M 10,3 l 1,0 0,1 -1,0 z M 12,3 l 1,0 0,1 -1,0 z M 13,3 l 1,0 0,1 -1,0 z M 18,3 l 1,0 0,1 -1,0 z M 20,3 l 1,0 0,1 -1,0 z M 21,3 l 1,0 0,1 -1,0 z M 22,3 l 1,0 0,1 -1,0 z M 24,3 l 1,0 0,1 -1,0 z M 0,4 l 1,0 0,1 -1,0 z M 2,4 l 1,0 0,1 -1,0 z M 3,4 l 1,0 0,1 -1,0 z M 4,4 l 1,0 0,1 -1,0 z M 6,4 l 1,0 0,1 -1,0 z M 11,4 l 1,0 0,1 -1,0 z M 13,4 l 1,0 0,1 -1,0 z M 16,4 l 1,0 0,1 -1,0 z M 18,4 l 1,0 0,1 -1,0 z M 20,4 l 1,0 0,1 -1,0 z M 21,4 l 1,0 0,1 -1,0 z M 22,4 l 1,0 0,1 -1,0 z M 24,4 l 1,0 0,1 -1,0 z M 0,5 l 1,0 0,1 -1,0 z M 6,5 l 1,0 0,1 -1,0 z M 8,5 l 1,0 0,1 -1,0 z M 10,5 l 1,0 0,1 -1,0 z M 12,5 l 1,0 0,1 -1,0 z M 13,5 l 1,0 0,1 -1,0 z M 14,5 l 1,0 0,1 -1,0 z M 15,5 l 1,0 0,1 -1,0 z M 16,5 l 1,0 0,1 -1,0 z M 18,5 l 1,0 0,1 -1,0 z M 24,5 l 1,0 0,1 -1,0 z M 0,6 l 1,0 0,1 -1,0 z M 1,6 l 1,0 0,1 -1,0 z M 2,6 l 1,0 0,1 -1,0 z M 3,6 l 1,0 0,1 -1,0 z M 4,6 l 1,0 0,1 -1,0 z M 5,6 l 1,0 0,1 -1,0 z M 6,6 l 1,0 0,1 -1,0 z M 8,6 l 1,0 0,1 -1,0 z M 10,6 l 1,0 0,1 -1,0 z M 12,6 l 1,0 0,1 -1,0 z M 14,6 l 1,0 0,1 -1,0 z M 16,6 l 1,0 0,1 -1,0 z M 18,6 l 1,0 0,1 -1,0 z M 19,6 l 1,0 0,1 -1,0 z M 20,6 l 1,0 0,1 -1,0 z M 21,6 l 1,0 0,1 -1,0 z M 22,6 l 1,0 0,1 -1,0 z M 23,6 l 1,0 0,1 -1,0 z M 24,6 l 1,0 0,1 -1,0 z M 9,7 l 1,0 0,1 -1,0 z M 10,7 l 1,0 0,1 -1,0 z M 12,7 l 1,0 0,1 -1,0 z M 14,7 l 1,0 0,1 -1,0 z M 0,8 l 1,0 0,1 -1,0 z M 1,8 l 1,0 0,1 -1,0 z M 2,8 l 1,0 0,1 -1,0 z M 3,8 l 1,0 0,1 -1,0 z M 4,8 l 1,0 0,1 -1,0 z M 6,8 l 1,0 0,1 -1,0 z M 7,8 l 1,0 0,1 -1,0 z M 8,8 l 1,0 0,1 -1,0 z M 9,8 l 1,0 0,1 -1,0 z M 11,8 l 1,0 0,1 -1,0 z M 12,8 l 1,0 0,1 -1,0 z M 14,8 l 1,0 0,1 -1,0 z M 15,8 l 1,0 0,1 -1,0 z M 17,8 l 1,0 0,1 -1,0 z M 19,8 l 1,0 0,1 -1,0 z M 21,8 l 1,0 0,1 -1,0 z M 23,8 l 1,0 0,1 -1,0 z M 0,9 l 1,0 0,1 -1,0 z M 3,9 l 1,0 0,1 -1,0 z M 4,9 l 1,0 0,1 -1,0 z M 5,9 l 1,0 0,1 -1,0 z M 8,9 l 1,0 0,1 -1,0 z M 11,9 l 1,0 0,1 -1,0 z M 13,9 l 1,0 0,1 -1,0 z M 16,9 l 1,0 0,1 -1,0 z M 19,9 l 1,0 0,1 -1,0 z M 23,9 l 1,0 0,1 -1,0 z M 0,10 l 1,0 0,1 -1,0 z M 1,10 l 1,0 0,1 -1,0 z M 2,10 l 1,0 0,1 -1,0 z M 4,10 l 1,0 0,1 -1,0 z M 5,10 l 1,0 0,1 -1,0 z M 6,10 l 1,0 0,1 -1,0 z M 8,10 l 1,0 0,1 -1,0 z M 10,10 l 1,0 0,1 -1,0 z M 13,10 l 1,0 0,1 -1,0 z M 15,10 l 1,0 0,1 -1,0 z M 19,10 l 1,0 0,1 -1,0 z M 20,10 l 1,0 0,1 -1,0 z M 21,10 l 1,0 0,1 -1,0 z M 23,10 l 1,0 0,1 -1,0 z M 24,10 l 1,0 0,1 -1,0 z M 1,11 l 1,0 0,1 -1,0 z M 7,11 l 1,0 0,1 -1,0 z M 8,11 l 1,0 0,1 -1,0 z M 11,11 l 1,0 0,1 -1,0 z M 16,11 l 1,0 0,1 -1,0 z M 17,11 l 1,0 0,1 -1,0 z M 18,11 l 1,0 0,1 -1,0 z M 19,11 l 1,0 0,1 -1,0 z M 24,11 l 1,0 0,1 -1,0 z M 0,12 l 1,0 0,1 -1,0 z M 2,12 l 1,0 0,1 -1,0 z M 5,12 l 1,0 0,1 -1,0 z M 6,12 l 1,0 0,1 -1,0 z M 8,12 l 1,0 0,1 -1,0 z M 9,12 l 1,0 0,1 -1,0 z M 10,12 l 1,0 0,1 -1,0 z M 11,12 l 1,0 0,1 -1,0 z M 12,12 l 1,0 0,1 -1,0 z M 13,12 l 1,0 0,1 -1,0 z M 14,12 l 1,0 0,1 -1,0 z M 17,12 l 1,0 0,1 -1,0 z M 18,12 l 1,0 0,1 -1,0 z M 20,12 l 1,0 0,1 -1,0 z M 22,12 l 1,0 0,1 -1,0 z M 23,12 l 1,0 0,1 -1,0 z M 24,12 l 1,0 0,1 -1,0 z M 0,13 l 1,0 0,1 -1,0 z M 1,13 l 1,0 0,1 -1,0 z M 5,13 l 1,0 0,1 -1,0 z M 7,13 l 1,0 0,1 -1,0 z M 9,13 l 1,0 0,1 -1,0 z M 11,13 l 1,0 0,1 -1,0 z M 12,13 l 1,0 0,1 -1,0 z M 13,13 l 1,0 0,1 -1,0 z M 17,13 l 1,0 0,1 -1,0 z M 19,13 l 1,0 0,1 -1,0 z M 21,13 l 1,0 0,1 -1,0 z M 23,13 l 1,0 0,1 -1,0 z M 0,14 l 1,0 0,1 -1,0 z M 4,14 l 1,0 0,1 -1,0 z M 5,14 l 1,0 0,1 -1,0 z M 6,14 l 1,0 0,1 -1,0 z M 9,14 l 1,0 0,1 -1,0 z M 10,14 l 1,0 0,1 -1,0 z M 13,14 l 1,0 0,1 -1,0 z M 14,14 l 1,0 0,1 -1,0 z M 15,14 l 1,0 0,1 -1,0 z M 17,14 l 1,0 0,1 -1,0 z M 18,14 l 1,0 0,1 -1,0 z M 19,14 l 1,0 0,1 -1,0 z M 20,14 l 1,0 0,1 -1,0 z M 21,14 l 1,0 0,1 -1,0 z M 23,14 l 1,0 0,1 -1,0 z M 24,14 l 1,0 0,1 -1,0 z M 0,15 l 1,0 0,1 -1,0 z M 2,15 l 1,0 0,1 -1,0 z M 5,15 l 1,0 0,1 -1,0 z M 14,15 l 1,0 0,1 -1,0 z M 18,15 l 1,0 0,1 -1,0 z M 19,15 l 1,0 0,1 -1,0 z M 20,15 l 1,0 0,1 -1,0 z M 24,15 l 1,0 0,1 -1,0 z M 0,16 l 1,0 0,1 -1,0 z M 2,16 l 1,0 0,1 -1,0 z M 5,16 l 1,0 0,1 -1,0 z M 6,16 l 1,0 0,1 -1,0 z M 8,16 l 1,0 0,1 -1,0 z M 10,16 l 1,0 0,1 -1,0 z M 13,16 l 1,0 0,1 -1,0 z M 14,16 l 1,0 0,1 -1,0 z M 15,16 l 1,0 0,1 -1,0 z M 16,16 l 1,0 0,1 -1,0 z M 17,16 l 1,0 0,1 -1,0 z M 18,16 l 1,0 0,1 -1,0 z M 19,16 l 1,0 0,1 -1,0 z M 20,16 l 1,0 0,1 -1,0 z M 22,16 l 1,0 0,1 -1,0 z M 8,17 l 1,0 0,1 -1,0 z M 11,17 l 1,0 0,1 -1,0 z M 12,17 l 1,0 0,1 -1,0 z M 13,17 l 1,0 0,1 -1,0 z M 15,17 l 1,0 0,1 -1,0 z M 16,17 l 1,0 0,1 -1,0 z M 20,17 l 1,0 0,1 -1,0 z M 21,17 l 1,0 0,1 -1,0 z M 0,18 l 1,0 0,1 -1,0 z M 1,18 l 1,0 0,1 -1,0 z M 2,18 l 1,0 0,1 -1,0 z M 3,18 l 1,0 0,1 -1,0 z M 4,18 l 1,0 0,1 -1,0 z M 5,18 l 1,0 0,1 -1,0 z M 6,18 l 1,0 0,1 -1,0 z M 8,18 l 1,0 0,1 -1,0 z M 9,18 l 1,0 0,1 -1,0 z M 12,18 l 1,0 0,1 -1,0 z M 13,18 l 1,0 0,1 -1,0 z M 16,18 l 1,0 0,1 -1,0 z M 18,18 l 1,0 0,1 -1,0 z M 20,18 l 1,0 0,1 -1,0 z M 22,18 l 1,0 0,1 -1,0 z M 23,18 l 1,0 0,1 -1,0 z M 24,18 l 1,0 0,1 -1,0 z M 0,19 l 1,0 0,1 -1,0 z M 6,19 l 1,0 0,1 -1,0 z M 10,19 l 1,0 0,1 -1,0 z M 12,19 l 1,0 0,1 -1,0 z M 16,19 l 1,0 0,1 -1,0 z M 20,19 l 1,0 0,1 -1,0 z M 21,19 l 1,0 0,1 -1,0 z M 23,19 l 1,0 0,1 -1,0 z M 0,20 l 1,0 0,1 -1,0 z M 2,20 l 1,0 0,1 -1,0 z M 3,20 l 1,0 0,1 -1,0 z M 4,20 l 1,0 0,1 -1,0 z M 6,20 l 1,0 0,1 -1,0 z M 8,20 l 1,0 0,1 -1,0 z M 11,20 l 1,0 0,1 -1,0 z M 13,20 l 1,0 0,1 -1,0 z M 14,20 l 1,0 0,1 -1,0 z M 15,20 l 1,0 0,1 -1,0 z M 16,20 l 1,0 0,1 -1,0 z M 17,20 l 1,0 0,1 -1,0 z M 18,20 l 1,0 0,1 -1,0 z M 19,20 l 1,0 0,1 -1,0 z M 20,20 l 1,0 0,1 -1,0 z M 22,20 l 1,0 0,1 -1,0 z M 23,20 l 1,0 0,1 -1,0 z M 0,21 l 1,0 0,1 -1,0 z M 2,21 l 1,0 0,1 -1,0 z M 3,21 l 1,0 0,1 -1,0 z M 4,21 l 1,0 0,1 -1,0 z M 6,21 l 1,0 0,1 -1,0 z M 8,21 l 1,0 0,1 -1,0 z M 9,21 l 1,0 0,1 -1,0 z M 10,21 l 1,0 0,1 -1,0 z M 11,21 l 1,0 0,1 -1,0 z M 12,21 l 1,0 0,1 -1,0 z M 13,21 l 1,0 0,1 -1,0 z M 17,21 l 1,0 0,1 -1,0 z M 18,21 l 1,0 0,1 -1,0 z M 20,21 l 1,0 0,1 -1,0 z M 21,21 l 1,0 0,1 -1,0 z M 22,21 l 1,0 0,1 -1,0 z M 23,21 l 1,0 0,1 -1,0 z M 24,21 l 1,0 0,1 -1,0 z M 0,22 l 1,0 0,1 -1,0 z M 2,22 l 1,0 0,1 -1,0 z M 3,22 l 1,0 0,1 -1,0 z M 4,22 l 1,0 0,1 -1,0 z M 6,22 l 1,0 0,1 -1,0 z M 8,22 l 1,0 0,1 -1,0 z M 9,22 l 1,0 0,1 -1,0 z M 21,22 l 1,0 0,1 -1,0 z M 22,22 l 1,0 0,1 -1,0 z M 24,22 l 1,0 0,1 -1,0 z M 0,23 l 1,0 0,1 -1,0 z M 6,23 l 1,0 0,1 -1,0 z M 8,23 l 1,0 0,1 -1,0 z M 11,23 l 1,0 0,1 -1,0 z M 12,23 l 1,0 0,1 -1,0 z M 14,23 l 1,0 0,1 -1,0 z M 16,23 l 1,0 0,1 -1,0 z M 19,23 l 1,0 0,1 -1,0 z M 20,23 l 1,0 0,1 -1,0 z M 21,23 l 1,0 0,1 -1,0 z M 24,23 l 1,0 0,1 -1,0 z M 0,24 l 1,0 0,1 -1,0 z M 1,24 l 1,0 0,1 -1,0 z M 2,24 l 1,0 0,1 -1,0 z M 3,24 l 1,0 0,1 -1,0 z M 4,24 l 1,0 0,1 -1,0 z M 5,24 l 1,0 0,1 -1,0 z M 6,24 l 1,0 0,1 -1,0 z M 8,24 l 1,0 0,1 -1,0 z M 9,24 l 1,0 0,1 -1,0 z M 10,24 l 1,0 0,1 -1,0 z M 11,24 l 1,0 0,1 -1,0 z M 12,24 l 1,0 0,1 -1,0 z M 14,24 l 1,0 0,1 -1,0 z M 18,24 l 1,0 0,1 -1,0 z M 19,24 l 1,0 0,1 -1,0 z M 20,24 l 1,0 0,1 -1,0 z M 21,24 l 1,0 0,1 -1,0 z M 22,24 l 1,0 0,1 -1,0 z M 23,24 l 1,0 0,1 -1,0 z M 24,24 l 1,0 0,1 -1,0 z " />
+	</g>
+</svg></div><div style="font-size:10.5px; font-weight:700; color:#1f2933; line-height:1;">GitHub</div></div>
     </div>
   </header>
 
@@ -388,8 +411,8 @@
                 <li><strong>Stage II (HALO-Gen):</strong> Reverse 57.9K HalLoc-Caption pairs + T2I benchmarks (RichHF-18K, EvalMuse-40K, GenEval) to localize violated prompt constraints and guide image repair.</li>
               </ul>
             </div>
-            <div class="note" style="font-size:10.9px; margin-top:auto;">
-              <strong>Core Shift:</strong> 10x smaller (7B vs. 72B), 1 forward pass, zero reference caption needed.
+            <div class="note" style="font-size:10.7px; margin-top:auto;">
+              <strong>HALO</strong> (<em>Hallucination Alignment, Localization &amp; Optimization</em>): 10x smaller (7B vs. 72B), 1 pass, reference-free.
             </div>
           </div>
 
@@ -399,11 +422,11 @@
               <div class="sub-h">Taxonomy: ZINA (72B) vs. HALO</div>
               <div style="display:flex; flex-direction:column; gap:10px; margin-top:4px;">
                 <div class="tax-card gray" style="padding:8px 10px;">
-                  <div style="font-size:11.4px; font-weight:700; color:#323f4b; margin-bottom:3px;">ZINA (72B, CVPR 2026) &bull; VisionHall (6.9K + 20K)</div>
+                  <div style="font-size:11.4px; font-weight:700; color:#4a5573; margin-bottom:3px;">ZINA (72B, CVPR 2026) &bull; VisionHall (6.9K + 20K)</div>
                   <p style="font-size:10.8px; line-height:1.38;"><strong>Data:</strong> 6.9K human-annotated (12 MLLMs, 211 annotators) + 20K graph-synthetic.<br/><strong>6 Classes:</strong> object (existence), spatial_relation, attribute, number, text (OCR), named_entities_fact.</p>
                 </div>
                 <div class="tax-card" style="padding:8px 10px;">
-                  <div style="font-size:11.4px; font-weight:700; color:#2d6a4f; margin-bottom:3px;">HALO (7B, 1-Pass) &bull; HalLoc (CVPR 2025)</div>
+                  <div style="font-size:11.4px; font-weight:700; color:#3b4a9e; margin-bottom:3px;">HALO (7B, 1-Pass) &bull; HalLoc (CVPR 2025)</div>
                   <p style="font-size:10.8px; line-height:1.38;"><strong>Data:</strong> Reference-free span localization across Caption &amp; VQA.<br/><strong>4 Classes:</strong> object (31.4K), attribute (28.1K), relationship (19.4K), scene (4.5K) &rarr; Stage II constraints.</p>
                 </div>
               </div>
@@ -422,8 +445,8 @@
                   <tr class="row-ref"><td><strong>Total</strong></td><td><strong>138,416</strong></td><td><strong>69,208</strong></td><td><strong>69,208</strong></td><td><strong>17,852 val</strong></td></tr>
                 </tbody>
               </table>
-              <div class="sub-h" style="margin-top:6px;">4-Task Output JSON</div>
-              <div class="json-box" style="font-size:9.8px; line-height:1.32; padding:5px 8px;"><span class="jk">"decision"</span>: <span class="js">"correct"</span>,
+              <div class="sub-h" style="margin-top:4px;">4-Task Output JSON</div>
+              <div class="json-box" style="font-size:9.6px; line-height:1.24; padding:4px 7px;"><span class="jk">"decision"</span>: <span class="js">"correct"</span>,
 <span class="jk">"hallucinations"</span>: [{<span class="jk">"span"</span>: <span class="js">"blue"</span>,
   <span class="jk">"category"</span>: <span class="js">"attribute"</span>, <span class="jk">"start"</span>: <span class="jn">2</span>, <span class="jk">"end"</span>: <span class="jn">6</span>, <span class="jk">"correction"</span>: <span class="js">"red"</span>}],
 <span class="jk">"corrected_text"</span>: <span class="js">"A red car beside a road."</span></div>
@@ -439,77 +462,77 @@
 
       <!-- BOX 2A: ZINA-72B ARCHITECTURE -->
       <section class="box">
-        <div class="box-hdr charcoal">2A. ZINA-72B Architecture (72 Billion, Two-Stage)</div>
+        <div class="box-hdr">2A. ZINA-72B Architecture (72 Billion, Two-Stage)</div>
         <div class="box-body">
           <div class="svg-wrap">
             <svg viewBox="0 0 760 356" style="max-height:362px;">
               <defs>
                 <marker id="arrD" markerWidth="11" markerHeight="9" refX="9" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
-                  <path d="M0,0.5 L9,4.5 L0,8.5 z" fill="#574b3a"/>
+                  <path d="M0,0.5 L9,4.5 L0,8.5 z" fill="#2f6592"/>
                 </marker>
               </defs>
               <!-- Inputs -->
-              <rect x="20" y="6" width="220" height="46" rx="6" fill="#f6f3ed" stroke="#5c5346" stroke-width="1.5"/>
-              <text x="130" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2933">Image I</text>
-              <text x="130" y="42" text-anchor="middle" font-size="11" fill="#5c5346">Visual Input</text>
+              <rect x="20" y="6" width="220" height="46" rx="6" fill="#e4f0fa" stroke="#7fb0d8" stroke-width="1.5"/>
+              <text x="130" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="#17375a">Image I</text>
+              <text x="130" y="42" text-anchor="middle" font-size="11" fill="#2f6592">Visual Input</text>
 
-              <rect x="270" y="6" width="220" height="46" rx="6" fill="#f6f3ed" stroke="#5c5346" stroke-width="1.5"/>
-              <text x="380" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2933">Candidate Text C</text>
-              <text x="380" y="42" text-anchor="middle" font-size="11" fill="#5c5346">Caption / VQA Response</text>
+              <rect x="270" y="6" width="220" height="46" rx="6" fill="#e4f0fa" stroke="#7fb0d8" stroke-width="1.5"/>
+              <text x="380" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="#17375a">Candidate Text C</text>
+              <text x="380" y="42" text-anchor="middle" font-size="11" fill="#2f6592">Caption / VQA Response</text>
 
-              <rect x="520" y="6" width="220" height="46" rx="6" fill="#f6f3ed" stroke="#5c5346" stroke-dasharray="5,3" stroke-width="1.5"/>
-              <text x="630" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2933">Reference Caption R</text>
-              <text x="630" y="42" text-anchor="middle" font-size="11" fill="#5c5346">Required Ground Truth</text>
+              <rect x="520" y="6" width="220" height="46" rx="6" fill="#e4f0fa" stroke="#7fb0d8" stroke-dasharray="5,3" stroke-width="1.5"/>
+              <text x="630" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="#17375a">Reference Caption R</text>
+              <text x="630" y="42" text-anchor="middle" font-size="11" fill="#2f6592">Required Ground Truth</text>
 
-              <line x1="130" y1="52" x2="130" y2="75" stroke="#574b3a" stroke-width="2" marker-end="url(#arrD)"/>
-              <line x1="380" y1="52" x2="380" y2="75" stroke="#574b3a" stroke-width="2" marker-end="url(#arrD)"/>
-              <line x1="630" y1="52" x2="630" y2="75" stroke="#574b3a" stroke-width="2" marker-end="url(#arrD)"/>
+              <line x1="130" y1="52" x2="130" y2="75" stroke="#2f6592" stroke-width="2" marker-end="url(#arrD)"/>
+              <line x1="380" y1="52" x2="380" y2="75" stroke="#2f6592" stroke-width="2" marker-end="url(#arrD)"/>
+              <line x1="630" y1="52" x2="630" y2="75" stroke="#2f6592" stroke-width="2" marker-end="url(#arrD)"/>
 
               <!-- Pass 1 -->
-              <rect x="20" y="76" width="720" height="114" rx="8" fill="#faf8f4" stroke="#323f4b" stroke-width="1.6"/>
-              <text x="380" y="96" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2933">PASS 1: HALLUCINATION DETECTION (72B VLM)</text>
+              <rect x="20" y="76" width="720" height="114" rx="8" fill="#f5f9fd" stroke="#7fb0d8" stroke-width="1.6"/>
+              <text x="380" y="96" text-anchor="middle" font-size="12.5" font-weight="700" fill="#17375a">PASS 1: HALLUCINATION DETECTION (72B VLM)</text>
 
-              <rect x="40" y="108" width="195" height="70" rx="6" fill="#f3ede2" stroke="#c8bba6" stroke-width="1.3"/>
-              <text x="137" y="130" text-anchor="middle" font-size="12.5" font-weight="700" fill="#3d3326">Vision Encoder</text>
-              <text x="137" y="148" text-anchor="middle" font-size="10.8" fill="#574b3a">mmproj-Q8_0</text>
-              <text x="137" y="165" text-anchor="middle" font-size="10.5" fill="#6b5d4a">Visual Embeddings</text>
+              <rect x="40" y="108" width="195" height="70" rx="6" fill="#cfe3f4" stroke="#7fb0d8" stroke-width="1.3"/>
+              <text x="137" y="130" text-anchor="middle" font-size="12.5" font-weight="700" fill="#17375a">Vision Encoder</text>
+              <text x="137" y="148" text-anchor="middle" font-size="10.8" fill="#2f6592">mmproj-Q8_0</text>
+              <text x="137" y="165" text-anchor="middle" font-size="10.5" fill="#3d6f9b">Visual Embeddings</text>
 
-              <line x1="235" y1="143" x2="279" y2="143" stroke="#574b3a" stroke-width="2" marker-end="url(#arrD)"/>
+              <line x1="235" y1="143" x2="279" y2="143" stroke="#2f6592" stroke-width="2" marker-end="url(#arrD)"/>
 
-              <rect x="280" y="108" width="230" height="70" rx="6" fill="#ebe2d3" stroke="#c2b39c" stroke-width="1.3"/>
-              <text x="395" y="130" text-anchor="middle" font-size="12.5" font-weight="700" fill="#3d3326">72B LLM Backbone</text>
-              <text x="395" y="148" text-anchor="middle" font-size="10.8" fill="#574b3a">IQ2_M GGUF (&gt;30 GB)</text>
-              <text x="395" y="165" text-anchor="middle" font-size="10.5" fill="#6b5d4a">Prompt_Detect</text>
+              <rect x="280" y="108" width="230" height="70" rx="6" fill="#b8d4ed" stroke="#6a9fcb" stroke-width="1.3"/>
+              <text x="395" y="130" text-anchor="middle" font-size="12.5" font-weight="700" fill="#17375a">72B LLM Backbone</text>
+              <text x="395" y="148" text-anchor="middle" font-size="10.8" fill="#2a5a85">IQ2_M GGUF (&gt;30 GB)</text>
+              <text x="395" y="165" text-anchor="middle" font-size="10.5" fill="#2f6592">Prompt_Detect</text>
 
-              <line x1="510" y1="143" x2="554" y2="143" stroke="#574b3a" stroke-width="2" marker-end="url(#arrD)"/>
+              <line x1="510" y1="143" x2="554" y2="143" stroke="#2f6592" stroke-width="2" marker-end="url(#arrD)"/>
 
-              <rect x="555" y="108" width="165" height="70" rx="6" fill="#e8e3da" stroke="#5c5346" stroke-width="1.2"/>
-              <text x="637" y="130" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2933">(word, tag) Pairs</text>
-              <text x="637" y="148" text-anchor="middle" font-size="10.8" fill="#323f4b">6 VisionHall</text>
-              <text x="637" y="165" text-anchor="middle" font-size="10.8" fill="#323f4b">Categories</text>
+              <rect x="555" y="108" width="165" height="70" rx="6" fill="#e4f0fa" stroke="#7fb0d8" stroke-width="1.2"/>
+              <text x="637" y="130" text-anchor="middle" font-size="12" font-weight="700" fill="#17375a">(word, tag) Pairs</text>
+              <text x="637" y="148" text-anchor="middle" font-size="10.8" fill="#2f6592">6 VisionHall</text>
+              <text x="637" y="165" text-anchor="middle" font-size="10.8" fill="#2f6592">Categories</text>
 
-              <line x1="380" y1="190" x2="380" y2="213" stroke="#574b3a" stroke-width="2.2" marker-end="url(#arrD)"/>
+              <line x1="380" y1="190" x2="380" y2="213" stroke="#2f6592" stroke-width="2.2" marker-end="url(#arrD)"/>
 
               <!-- Pass 2 -->
-              <rect x="20" y="214" width="720" height="94" rx="8" fill="#faf8f4" stroke="#5c5346" stroke-width="1.6"/>
-              <text x="380" y="234" text-anchor="middle" font-size="12.5" font-weight="700" fill="#323f4b">PASS 2: SEPARATE EDITING CALL (72B VLM)</text>
+              <rect x="20" y="214" width="720" height="94" rx="8" fill="#f5f9fd" stroke="#7fb0d8" stroke-width="1.6"/>
+              <text x="380" y="234" text-anchor="middle" font-size="12.5" font-weight="700" fill="#17375a">PASS 2: SEPARATE EDITING CALL (72B VLM)</text>
 
-              <rect x="40" y="245" width="315" height="52" rx="6" fill="#f3ede2" stroke="#c8bba6" stroke-width="1.3"/>
-              <text x="197" y="268" text-anchor="middle" font-size="12.2" font-weight="700" fill="#3d3326">Prompt_Edit + Detected Tags</text>
-              <text x="197" y="286" text-anchor="middle" font-size="10.8" fill="#574b3a">Second Full 72B Forward Pass</text>
+              <rect x="40" y="245" width="315" height="52" rx="6" fill="#cfe3f4" stroke="#7fb0d8" stroke-width="1.3"/>
+              <text x="197" y="268" text-anchor="middle" font-size="12.2" font-weight="700" fill="#17375a">Prompt_Edit + Detected Tags</text>
+              <text x="197" y="286" text-anchor="middle" font-size="10.8" fill="#2f6592">Second Full 72B Forward Pass</text>
 
-              <line x1="355" y1="271" x2="404" y2="271" stroke="#574b3a" stroke-width="2" marker-end="url(#arrD)"/>
+              <line x1="355" y1="271" x2="404" y2="271" stroke="#2f6592" stroke-width="2" marker-end="url(#arrD)"/>
 
-              <rect x="405" y="245" width="315" height="52" rx="6" fill="#e8e3da" stroke="#5c5346" stroke-width="1.2"/>
-              <text x="562" y="268" text-anchor="middle" font-size="12.2" font-weight="700" fill="#1f2933">Edited Caption &amp; Tags</text>
-              <text x="562" y="286" text-anchor="middle" font-size="10.8" fill="#323f4b">pred_with_tags &amp; pred</text>
+              <rect x="405" y="245" width="315" height="52" rx="6" fill="#e4f0fa" stroke="#7fb0d8" stroke-width="1.2"/>
+              <text x="562" y="268" text-anchor="middle" font-size="12.2" font-weight="700" fill="#17375a">Edited Caption &amp; Tags</text>
+              <text x="562" y="286" text-anchor="middle" font-size="10.8" fill="#2f6592">pred_with_tags &amp; pred</text>
 
               <!-- Bottleneck -->
-              <rect x="20" y="318" width="720" height="32" rx="5" fill="#f6f3ed" stroke="#d4ccc0"/>
-              <text x="380" y="338" text-anchor="middle" font-size="10.8" font-weight="600" fill="#1f2933">Limitations: 72B Size (~144+ GB 16-bit / &gt;30 GB IQ2_M) &bull; 2 Sequential Passes &bull; Requires Reference R &bull; No [start, end] Offsets</text>
+              <rect x="20" y="318" width="720" height="32" rx="5" fill="#fbf2df" stroke="#e3c48a"/>
+              <text x="380" y="338" text-anchor="middle" font-size="10.8" font-weight="600" fill="#6a4510">Limitations: 72B Size (~144+ GB 16-bit / &gt;30 GB IQ2_M) &bull; 2 Sequential Passes &bull; Requires Reference R &bull; No [start, end] Offsets</text>
             </svg>
           </div>
-          <div class="note-gray" style="font-size:11px; line-height:1.3;">
+          <div class="note" style="font-size:11px; line-height:1.3;">
             <strong>ZINA (CVPR 2026) &amp; Its Limitations:</strong> Trained on VisionHall (6.9K + 20K) across 6 classes (86.79% Seg F1 at 72B). <strong>Problems:</strong> requires ~144+ GB VRAM in 16-bit (&gt;30 GB quantized), 2x latency (two passes), a ground-truth reference (--ref), and lacks [start, end] offsets.
           </div>
         </div>
@@ -523,88 +546,88 @@
             <svg viewBox="0 0 760 388" style="max-height:364px;">
               <defs>
                 <marker id="arrG" markerWidth="11" markerHeight="9" refX="9" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
-                  <path d="M0,0.5 L9,4.5 L0,8.5 z" fill="#2d6a4f"/>
+                  <path d="M0,0.5 L9,4.5 L0,8.5 z" fill="#3b4a9e"/>
                 </marker>
               </defs>
               <!-- Inputs -->
-              <rect x="20" y="6" width="350" height="46" rx="6" fill="#edf6f0" stroke="#3a7d5c" stroke-width="1.5"/>
-              <text x="195" y="25" text-anchor="middle" font-size="12.5" font-weight="700" fill="#143d2b">Image I + Candidate Text T (Reference-Free)</text>
-              <text x="195" y="42" text-anchor="middle" font-size="10.8" fill="#3a7d5c">Caption or VQA Question + Answer (No --ref)</text>
+              <rect x="20" y="6" width="350" height="46" rx="6" fill="#eef1fb" stroke="#6f80cc" stroke-width="1.5"/>
+              <text x="195" y="25" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2a5c">Image I + Candidate Text T (Reference-Free)</text>
+              <text x="195" y="42" text-anchor="middle" font-size="10.8" fill="#236b47">Caption or VQA Question + Answer (No --ref)</text>
 
-              <rect x="390" y="6" width="350" height="46" rx="6" fill="#edf6f0" stroke="#3a7d5c" stroke-width="1.5"/>
-              <text x="565" y="25" text-anchor="middle" font-size="12.5" font-weight="700" fill="#143d2b">Two-Phase Supervision</text>
-              <text x="565" y="42" text-anchor="middle" font-size="10.5" fill="#323f4b">138.4K HalLoc (Phase 1) &rarr; 1,170 Pairs (Phase 2)</text>
+              <rect x="390" y="6" width="350" height="46" rx="6" fill="#eef1fb" stroke="#6f80cc" stroke-width="1.5"/>
+              <text x="565" y="25" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2a5c">Two-Phase Supervision</text>
+              <text x="565" y="42" text-anchor="middle" font-size="10.5" fill="#4a5573">138.4K HalLoc (Phase 1) &rarr; 1,170 Pairs (Phase 2)</text>
 
-              <line x1="195" y1="52" x2="195" y2="73" stroke="#2d6a4f" stroke-width="2" marker-end="url(#arrG)"/>
-              <line x1="565" y1="52" x2="565" y2="73" stroke="#2d6a4f" stroke-width="2" marker-end="url(#arrG)"/>
+              <line x1="195" y1="52" x2="195" y2="73" stroke="#3b4a9e" stroke-width="2" marker-end="url(#arrG)"/>
+              <line x1="565" y1="52" x2="565" y2="73" stroke="#3b4a9e" stroke-width="2" marker-end="url(#arrG)"/>
 
               <!-- Shared Backbone -->
-              <rect x="20" y="74" width="720" height="110" rx="8" fill="#f8fbff" stroke="#3a7d5c" stroke-width="1.6"/>
-              <text x="380" y="94" text-anchor="middle" font-size="12.2" font-weight="700" fill="#143d2b">SHARED 4-BIT NF4 VLM BACKBONE (Qwen2.5-VL-7B-Instruct, Frozen Base)</text>
+              <rect x="20" y="74" width="720" height="110" rx="8" fill="#f7f8fd" stroke="#6f80cc" stroke-width="1.6"/>
+              <text x="380" y="94" text-anchor="middle" font-size="12.2" font-weight="700" fill="#1f2a5c">SHARED 4-BIT NF4 VLM BACKBONE (Qwen2.5-VL-7B-Instruct, Frozen Base)</text>
 
-              <rect x="36" y="106" width="185" height="66" rx="6" fill="#3a7d5c"/>
-              <text x="128" y="127" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">ViT + Patch Merger</text>
-              <text x="128" y="144" text-anchor="middle" font-size="10.5" fill="#d6ebde">Dynamic Resolution</text>
-              <text x="128" y="160" text-anchor="middle" font-size="10.5" fill="#edf6f0">Visual Patch Tokens</text>
+              <rect x="36" y="106" width="185" height="66" rx="6" fill="#d6ddf6" stroke="#8f9dd9" stroke-width="1.3"/>
+              <text x="128" y="127" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2a5c">ViT + Patch Merger</text>
+              <text x="128" y="144" text-anchor="middle" font-size="10.5" fill="#236b47">Dynamic Resolution</text>
+              <text x="128" y="160" text-anchor="middle" font-size="10.5" fill="#236b47">Visual Patch Tokens</text>
 
-              <line x1="221" y1="139" x2="259" y2="139" stroke="#2d6a4f" stroke-width="2" marker-end="url(#arrG)"/>
+              <line x1="221" y1="139" x2="259" y2="139" stroke="#3b4a9e" stroke-width="2" marker-end="url(#arrG)"/>
 
-              <rect x="260" y="106" width="235" height="66" rx="6" fill="#2d6a4f"/>
-              <text x="377" y="127" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">7B LLM Backbone</text>
-              <text x="377" y="144" text-anchor="middle" font-size="10.5" fill="#d6ebde">4-bit NF4 Double Quant</text>
-              <text x="377" y="160" text-anchor="middle" font-size="10.5" fill="#edf6f0">Cross-Modal Attention</text>
+              <rect x="260" y="106" width="235" height="66" rx="6" fill="#bcc7ee" stroke="#7f8fd6" stroke-width="1.3"/>
+              <text x="377" y="127" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2a5c">7B LLM Backbone</text>
+              <text x="377" y="144" text-anchor="middle" font-size="10.5" fill="#34439a">4-bit NF4 Double Quant</text>
+              <text x="377" y="160" text-anchor="middle" font-size="10.5" fill="#34439a">Cross-Modal Attention</text>
 
-              <line x1="495" y1="139" x2="533" y2="139" stroke="#2d6a4f" stroke-width="2" marker-end="url(#arrG)"/>
+              <line x1="495" y1="139" x2="533" y2="139" stroke="#3b4a9e" stroke-width="2" marker-end="url(#arrG)"/>
 
-              <rect x="534" y="106" width="190" height="66" rx="6" fill="#edf6f0" stroke="#3a7d5c" stroke-width="1.4"/>
-              <text x="629" y="127" text-anchor="middle" font-size="11.8" font-weight="700" fill="#143d2b">Phase 1: Unified SFT</text>
-              <text x="629" y="144" text-anchor="middle" font-size="10.5" fill="#3a7d5c">QLoRA (r=64, &alpha;=128)</text>
-              <text x="629" y="160" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2d6a4f">Anchor: cp2000</text>
+              <rect x="534" y="106" width="190" height="66" rx="6" fill="#eef1fb" stroke="#6f80cc" stroke-width="1.4"/>
+              <text x="629" y="127" text-anchor="middle" font-size="11.8" font-weight="700" fill="#1f2a5c">Phase 1: Unified SFT</text>
+              <text x="629" y="144" text-anchor="middle" font-size="10.5" fill="#236b47">QLoRA (r=64, &alpha;=128)</text>
+              <text x="629" y="160" text-anchor="middle" font-size="10.5" font-weight="700" fill="#3b4a9e">Anchor: cp2000</text>
 
-              <line x1="380" y1="184" x2="380" y2="205" stroke="#2d6a4f" stroke-width="2.2" marker-end="url(#arrG)"/>
+              <line x1="380" y1="184" x2="380" y2="205" stroke="#3b4a9e" stroke-width="2.2" marker-end="url(#arrG)"/>
 
               <!-- Phase 2 LN-DPO -->
-              <rect x="20" y="204" width="720" height="98" rx="8" fill="#faf8f4" stroke="#3a7d5c" stroke-width="1.6"/>
-              <text x="380" y="223" text-anchor="middle" font-size="12.2" font-weight="700" fill="#143d2b">PHASE 2: DUAL-ADAPTER LN-DPO + NLL ALIGNMENT</text>
+              <rect x="20" y="204" width="720" height="98" rx="8" fill="#f7f8fd" stroke="#6f80cc" stroke-width="1.6"/>
+              <text x="380" y="223" text-anchor="middle" font-size="12.2" font-weight="700" fill="#1f2a5c">PHASE 2: DUAL-ADAPTER LN-DPO + NLL ALIGNMENT</text>
 
-              <rect x="36" y="234" width="210" height="58" rx="6" fill="#d6ebde" stroke="#8ab89d" stroke-width="1.3"/>
-              <text x="141" y="253" text-anchor="middle" font-size="11.8" font-weight="700" fill="#143d2b">Policy LoRA ("default")</text>
-              <text x="141" y="269" text-anchor="middle" font-size="10.5" fill="#2d6a4f">Trainable (lr=2e-6, 1 Ep)</text>
-              <text x="141" y="284" text-anchor="middle" font-size="10" fill="#2d6a4f">50% FP / 50% FN Guards</text>
+              <rect x="36" y="234" width="210" height="58" rx="6" fill="#d6ddf6" stroke="#8f9dd9" stroke-width="1.3"/>
+              <text x="141" y="253" text-anchor="middle" font-size="11.8" font-weight="700" fill="#1f2a5c">Policy LoRA ("default")</text>
+              <text x="141" y="269" text-anchor="middle" font-size="10.5" fill="#3b4a9e">Trainable (lr=2e-6, 1 Ep)</text>
+              <text x="141" y="284" text-anchor="middle" font-size="10" fill="#3b4a9e">50% FP / 50% FN Guards</text>
 
-              <rect x="262" y="234" width="190" height="58" rx="6" fill="#5b7fa6"/>
-              <text x="357" y="253" text-anchor="middle" font-size="11.8" font-weight="700" fill="#ffffff">Ref LoRA ("ref")</text>
-              <text x="357" y="269" text-anchor="middle" font-size="10.5" fill="#f1f5f9">Frozen cp2000 Weights</text>
-              <text x="357" y="284" text-anchor="middle" font-size="10" fill="#e8e3da">KL Reference Policy</text>
+              <rect x="262" y="234" width="190" height="58" rx="6" fill="#f1f3fc" stroke="#9aa7de" stroke-width="1.3"/>
+              <text x="357" y="253" text-anchor="middle" font-size="11.8" font-weight="700" fill="#1f2a5c">Ref LoRA ("ref")</text>
+              <text x="357" y="269" text-anchor="middle" font-size="10.5" fill="#3b4a9e">Frozen cp2000 Weights</text>
+              <text x="357" y="284" text-anchor="middle" font-size="10" fill="#236b47">KL Reference Policy</text>
 
-              <line x1="452" y1="263" x2="483" y2="263" stroke="#2d6a4f" stroke-width="2" marker-end="url(#arrG)"/>
+              <line x1="452" y1="263" x2="483" y2="263" stroke="#3b4a9e" stroke-width="2" marker-end="url(#arrG)"/>
 
-              <rect x="486" y="234" width="238" height="58" rx="6" fill="#d6ebde" stroke="#3a7d5c" stroke-width="1.4"/>
-              <text x="605" y="251" text-anchor="middle" font-size="11.2" font-weight="700" fill="#143d2b">Length-Normalized Objective</text>
-              <text x="605" y="269" text-anchor="middle" font-size="11" fill="#1f2933" style="font-family:'Times New Roman',Georgia,serif;"><tspan font-style="italic">&#8466;</tspan> = <tspan font-style="italic">&#8466;</tspan><tspan baseline-shift="sub" font-size="7.5">LN-DPO</tspan>(<tspan font-style="italic">&beta;</tspan>=1) + 0.5 <tspan font-style="italic">&#8466;</tspan><tspan baseline-shift="sub" font-size="7.5">NLL</tspan></text>
-              <text x="605" y="285" text-anchor="middle" font-size="10.4" fill="#2d6a4f" style="font-family:'Times New Roman',Georgia,serif;">log <tspan font-style="italic">&pi;</tspan>(<tspan font-style="italic">y</tspan>|<tspan font-style="italic">x</tspan>) = <tspan font-size="9.5">(1/|<tspan font-style="italic">y</tspan>|)</tspan> &Sigma; log <tspan font-style="italic">P</tspan>(<tspan font-style="italic">y</tspan><tspan baseline-shift="sub" font-size="7.4" font-style="italic">t</tspan>|<tspan font-style="italic">x</tspan>,<tspan font-style="italic">y</tspan><tspan baseline-shift="sub" font-size="7.4">&lt;<tspan font-style="italic">t</tspan></tspan>)</text>
+              <rect x="486" y="234" width="238" height="58" rx="6" fill="#d6ddf6" stroke="#6f80cc" stroke-width="1.4"/>
+              <text x="605" y="251" text-anchor="middle" font-size="11.2" font-weight="700" fill="#1f2a5c">Length-Normalized Objective</text>
+              <text x="605" y="269" text-anchor="middle" font-size="11" fill="#263050" style="font-family:'Times New Roman',Georgia,serif;"><tspan font-style="italic">&#8466;</tspan> = <tspan font-style="italic">&#8466;</tspan><tspan baseline-shift="sub" font-size="7.5">LN-DPO</tspan>(<tspan font-style="italic">&beta;</tspan>=1) + 0.5 <tspan font-style="italic">&#8466;</tspan><tspan baseline-shift="sub" font-size="7.5">NLL</tspan></text>
+              <text x="605" y="285" text-anchor="middle" font-size="10.4" fill="#3b4a9e" style="font-family:'Times New Roman',Georgia,serif;">log <tspan font-style="italic">&pi;</tspan>(<tspan font-style="italic">y</tspan>|<tspan font-style="italic">x</tspan>) = <tspan font-size="9.5">(1/|<tspan font-style="italic">y</tspan>|)</tspan> &Sigma; log <tspan font-style="italic">P</tspan>(<tspan font-style="italic">y</tspan><tspan baseline-shift="sub" font-size="7.4" font-style="italic">t</tspan>|<tspan font-style="italic">x</tspan>,<tspan font-style="italic">y</tspan><tspan baseline-shift="sub" font-size="7.4">&lt;<tspan font-style="italic">t</tspan></tspan>)</text>
 
-              <line x1="380" y1="302" x2="380" y2="320" stroke="#2d6a4f" stroke-width="2.2" marker-end="url(#arrG)"/>
+              <line x1="380" y1="302" x2="380" y2="320" stroke="#3b4a9e" stroke-width="2.2" marker-end="url(#arrG)"/>
 
               <!-- 4-Point Output Container -->
-              <rect x="20" y="322" width="720" height="62" rx="7" fill="#edf6f0" stroke="#3a7d5c" stroke-width="1.5"/>
-              <text x="380" y="338" text-anchor="middle" font-size="11.2" font-weight="700" fill="#143d2b">SINGLE-PASS 4-TASK JSON OUTPUT</text>
+              <rect x="20" y="322" width="720" height="62" rx="7" fill="#eef1fb" stroke="#6f80cc" stroke-width="1.5"/>
+              <text x="380" y="338" text-anchor="middle" font-size="11.2" font-weight="700" fill="#1f2a5c">SINGLE-PASS 4-TASK JSON OUTPUT</text>
 
-              <rect x="32" y="345" width="165" height="32" rx="5" fill="#3a7d5c"/>
-              <text x="114" y="359" text-anchor="middle" font-size="10.8" font-weight="700" fill="#ffffff">1. Decision</text>
-              <text x="114" y="371" text-anchor="middle" font-size="9.5" fill="#d6ebde">correct / preserve</text>
+              <rect x="32" y="345" width="165" height="32" rx="5" fill="#d6ddf6" stroke="#8f9dd9"/>
+              <text x="114" y="359" text-anchor="middle" font-size="10.8" font-weight="700" fill="#1f2a5c">1. Decision</text>
+              <text x="114" y="371" text-anchor="middle" font-size="9.5" fill="#3b4a9e">correct / preserve</text>
 
-              <rect x="209" y="345" width="165" height="32" rx="5" fill="#3a7d5c"/>
-              <text x="291" y="359" text-anchor="middle" font-size="10.8" font-weight="700" fill="#ffffff">2. Span Offsets</text>
-              <text x="291" y="371" text-anchor="middle" font-size="9.5" fill="#d6ebde">Exact [start, end]</text>
+              <rect x="209" y="345" width="165" height="32" rx="5" fill="#d6ddf6" stroke="#8f9dd9"/>
+              <text x="291" y="359" text-anchor="middle" font-size="10.8" font-weight="700" fill="#1f2a5c">2. Span Offsets</text>
+              <text x="291" y="371" text-anchor="middle" font-size="9.5" fill="#3b4a9e">Exact [start, end]</text>
 
-              <rect x="386" y="345" width="165" height="32" rx="5" fill="#3a7d5c"/>
-              <text x="468" y="359" text-anchor="middle" font-size="10.8" font-weight="700" fill="#ffffff">3. 4-Class Category</text>
-              <text x="468" y="371" text-anchor="middle" font-size="9.5" fill="#d6ebde">Obj / Attr / Rel / Scene</text>
+              <rect x="386" y="345" width="165" height="32" rx="5" fill="#d6ddf6" stroke="#8f9dd9"/>
+              <text x="468" y="359" text-anchor="middle" font-size="10.8" font-weight="700" fill="#1f2a5c">3. 4-Class Category</text>
+              <text x="468" y="371" text-anchor="middle" font-size="9.5" fill="#3b4a9e">Obj / Attr / Rel / Scene</text>
 
-              <rect x="563" y="345" width="165" height="32" rx="5" fill="#3a7d5c"/>
-              <text x="645" y="359" text-anchor="middle" font-size="10.8" font-weight="700" fill="#ffffff">4. Minimal Edit</text>
-              <text x="645" y="371" text-anchor="middle" font-size="9.5" fill="#d6ebde">corrected_text</text>
+              <rect x="563" y="345" width="165" height="32" rx="5" fill="#d6ddf6" stroke="#8f9dd9"/>
+              <text x="645" y="359" text-anchor="middle" font-size="10.8" font-weight="700" fill="#1f2a5c">4. Minimal Edit</text>
+              <text x="645" y="371" text-anchor="middle" font-size="9.5" fill="#3b4a9e">corrected_text</text>
             </svg>
           </div>
           <div class="note">
@@ -621,70 +644,70 @@
             <svg viewBox="0 0 760 388" style="max-height:412px;">
               <defs>
                 <marker id="arrT" markerWidth="11" markerHeight="9" refX="9" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
-                  <path d="M0,0.5 L9,4.5 L0,8.5 z" fill="#2d6a4f"/>
+                  <path d="M0,0.5 L9,4.5 L0,8.5 z" fill="#0f6b66"/>
                 </marker>
               </defs>
               <!-- Inputs -->
-              <rect x="20" y="6" width="350" height="46" rx="6" fill="#edf6f0" stroke="#3a7d5c" stroke-width="1.5"/>
-              <text x="195" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="#143d2b">Generative Text Prompt P</text>
-              <text x="195" y="42" text-anchor="middle" font-size="11" fill="#323f4b">Prescriptive Visual Constraints</text>
+              <rect x="20" y="6" width="350" height="46" rx="6" fill="#e3f4f2" stroke="#5fb5ad" stroke-width="1.5"/>
+              <text x="195" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="#0d3f3c">Generative Text Prompt P</text>
+              <text x="195" y="42" text-anchor="middle" font-size="11" fill="#3f5f5c">Prescriptive Visual Constraints</text>
 
-              <rect x="390" y="6" width="350" height="46" rx="6" fill="#edf6f0" stroke="#3a7d5c" stroke-width="1.5"/>
-              <text x="565" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="#143d2b">Synthesized Image I<tspan baseline-shift="sub" font-size="9">gen</tspan></text>
-              <text x="565" y="42" text-anchor="middle" font-size="11" fill="#323f4b">Diffusion Output (SDXL / Flux)</text>
+              <rect x="390" y="6" width="350" height="46" rx="6" fill="#e3f4f2" stroke="#5fb5ad" stroke-width="1.5"/>
+              <text x="565" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="#0d3f3c">Synthesized Image I<tspan baseline-shift="sub" font-size="9">gen</tspan></text>
+              <text x="565" y="42" text-anchor="middle" font-size="11" fill="#3f5f5c">Diffusion Output (SDXL / Flux)</text>
 
-              <line x1="195" y1="52" x2="195" y2="75" stroke="#2d6a4f" stroke-width="2" marker-end="url(#arrT)"/>
-              <line x1="565" y1="52" x2="565" y2="75" stroke="#2d6a4f" stroke-width="2" marker-end="url(#arrT)"/>
+              <line x1="195" y1="52" x2="195" y2="75" stroke="#3f9d94" stroke-width="2" marker-end="url(#arrT)"/>
+              <line x1="565" y1="52" x2="565" y2="75" stroke="#3f9d94" stroke-width="2" marker-end="url(#arrT)"/>
 
               <!-- Supervision Pipeline -->
-              <rect x="20" y="76" width="720" height="98" rx="8" fill="#f8fbff" stroke="#3a7d5c" stroke-width="1.6"/>
-              <text x="380" y="96" text-anchor="middle" font-size="12.5" font-weight="700" fill="#143d2b">REVERSED SUPERVISION PIPELINE (PART A + PART B)</text>
+              <rect x="20" y="76" width="720" height="98" rx="8" fill="#f4fbfa" stroke="#5fb5ad" stroke-width="1.6"/>
+              <text x="380" y="96" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0d3f3c">REVERSED SUPERVISION PIPELINE (PART A + PART B)</text>
 
-              <rect x="40" y="108" width="325" height="54" rx="6" fill="#3a7d5c"/>
-              <text x="202" y="130" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Part A: Reversed HalLoc-Caption</text>
-              <text x="202" y="148" text-anchor="middle" font-size="10.8" fill="#d6ebde">57.9K Pairs (Visible Contradiction Filter)</text>
+              <rect x="40" y="108" width="325" height="54" rx="6" fill="#c4e6e1" stroke="#5fb5ad" stroke-width="1.3"/>
+              <text x="202" y="130" text-anchor="middle" font-size="12" font-weight="700" fill="#0d3f3c">Part A: Reversed HalLoc-Caption</text>
+              <text x="202" y="148" text-anchor="middle" font-size="10.8" fill="#1b7a73">57.9K Pairs (Visible Contradiction Filter)</text>
 
-              <rect x="395" y="108" width="325" height="54" rx="6" fill="#f3ede2" stroke="#c8bba6" stroke-width="1.3"/>
-              <text x="557" y="130" text-anchor="middle" font-size="12" font-weight="700" fill="#3d3326">Part B: Real Diffusion Benchmarks</text>
-              <text x="557" y="148" text-anchor="middle" font-size="10.8" fill="#574b3a">RichHF-18K &bull; EvalMuse-40K &bull; GenEval</text>
+              <rect x="395" y="108" width="325" height="54" rx="6" fill="#ecf7f5" stroke="#9fd4cc" stroke-width="1.3"/>
+              <text x="557" y="130" text-anchor="middle" font-size="12" font-weight="700" fill="#0d4a45">Part B: Real Diffusion Benchmarks</text>
+              <text x="557" y="148" text-anchor="middle" font-size="10.8" fill="#1b7a73">RichHF-18K &bull; EvalMuse-40K &bull; GenEval</text>
 
-              <line x1="380" y1="174" x2="380" y2="197" stroke="#2d6a4f" stroke-width="2.2" marker-end="url(#arrT)"/>
+              <line x1="380" y1="174" x2="380" y2="197" stroke="#3f9d94" stroke-width="2.2" marker-end="url(#arrT)"/>
 
               <!-- Verifier -->
-              <rect x="20" y="198" width="720" height="102" rx="8" fill="#faf8f4" stroke="#3a7d5c" stroke-width="1.6"/>
-              <text x="380" y="218" text-anchor="middle" font-size="12.5" font-weight="700" fill="#143d2b">HALO-GEN CROSS-MODAL VERIFIER (7B)</text>
+              <rect x="20" y="198" width="720" height="102" rx="8" fill="#f4fbfa" stroke="#5fb5ad" stroke-width="1.6"/>
+              <text x="380" y="218" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0d3f3c">HALO-GEN CROSS-MODAL VERIFIER (7B)</text>
 
-              <rect x="40" y="230" width="315" height="56" rx="6" fill="#2d6a4f"/>
-              <text x="197" y="253" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">ViT + Patch Merger</text>
-              <text x="197" y="271" text-anchor="middle" font-size="10.8" fill="#d6ebde">Initialized from Stage-I cp2000</text>
+              <rect x="40" y="230" width="315" height="56" rx="6" fill="#c4e6e1" stroke="#5fb5ad" stroke-width="1.3"/>
+              <text x="197" y="253" text-anchor="middle" font-size="12" font-weight="700" fill="#0d3f3c">ViT + Patch Merger</text>
+              <text x="197" y="271" text-anchor="middle" font-size="10.8" fill="#1b7a73">Initialized from Stage-I cp2000</text>
 
-              <line x1="355" y1="258" x2="404" y2="258" stroke="#2d6a4f" stroke-width="2" marker-end="url(#arrT)"/>
+              <line x1="355" y1="258" x2="404" y2="258" stroke="#3f9d94" stroke-width="2" marker-end="url(#arrT)"/>
 
-              <rect x="405" y="230" width="315" height="56" rx="6" fill="#d6ebde" stroke="#7fb093" stroke-width="1.3"/>
-              <text x="562" y="253" text-anchor="middle" font-size="12" font-weight="700" fill="#143d2b">Constraint Verification Head</text>
-              <text x="562" y="271" text-anchor="middle" font-size="10.8" fill="#2d6a4f">Obj &bull; Attr &bull; Rel &bull; Scene Grounding</text>
+              <rect x="405" y="230" width="315" height="56" rx="6" fill="#cdebe6" stroke="#4fa9a0" stroke-width="1.3"/>
+              <text x="562" y="253" text-anchor="middle" font-size="12" font-weight="700" fill="#0d3f3c">Constraint Verification Head</text>
+              <text x="562" y="271" text-anchor="middle" font-size="10.8" fill="#0f5f59">Obj &bull; Attr &bull; Rel &bull; Scene Grounding</text>
 
-              <line x1="380" y1="300" x2="380" y2="319" stroke="#2d6a4f" stroke-width="2.2" marker-end="url(#arrT)"/>
+              <line x1="380" y1="300" x2="380" y2="319" stroke="#3f9d94" stroke-width="2.2" marker-end="url(#arrT)"/>
 
               <!-- Output -->
-              <rect x="20" y="320" width="720" height="64" rx="7" fill="#edf6f0" stroke="#3a7d5c" stroke-width="1.5"/>
-              <text x="380" y="337" text-anchor="middle" font-size="11.2" font-weight="700" fill="#143d2b">SINGLE-PASS T2I FAITHFULNESS JSON OUTPUT</text>
+              <rect x="20" y="320" width="720" height="64" rx="7" fill="#e3f4f2" stroke="#5fb5ad" stroke-width="1.5"/>
+              <text x="380" y="337" text-anchor="middle" font-size="11.2" font-weight="700" fill="#0d3f3c">SINGLE-PASS T2I FAITHFULNESS JSON OUTPUT</text>
 
-              <rect x="32" y="345" width="165" height="32" rx="5" fill="#3a7d5c"/>
-              <text x="114" y="359" text-anchor="middle" font-size="10.8" font-weight="700" fill="#ffffff">1. Verdict</text>
-              <text x="114" y="371" text-anchor="middle" font-size="9.5" fill="#d6ebde">faithful / violation</text>
+              <rect x="32" y="345" width="165" height="32" rx="5" fill="#c4e6e1" stroke="#5fb5ad"/>
+              <text x="114" y="359" text-anchor="middle" font-size="10.8" font-weight="700" fill="#0d3f3c">1. Verdict</text>
+              <text x="114" y="371" text-anchor="middle" font-size="9.5" fill="#1b7a73">faithful / violation</text>
 
-              <rect x="209" y="345" width="165" height="32" rx="5" fill="#3a7d5c"/>
-              <text x="291" y="359" text-anchor="middle" font-size="10.8" font-weight="700" fill="#ffffff">2. Prompt Spans</text>
-              <text x="291" y="371" text-anchor="middle" font-size="9.5" fill="#d6ebde">Violated phrases</text>
+              <rect x="209" y="345" width="165" height="32" rx="5" fill="#c4e6e1" stroke="#5fb5ad"/>
+              <text x="291" y="359" text-anchor="middle" font-size="10.8" font-weight="700" fill="#0d3f3c">2. Prompt Spans</text>
+              <text x="291" y="371" text-anchor="middle" font-size="9.5" fill="#1b7a73">Violated phrases</text>
 
-              <rect x="386" y="345" width="165" height="32" rx="5" fill="#3a7d5c"/>
-              <text x="468" y="359" text-anchor="middle" font-size="10.8" font-weight="700" fill="#ffffff">3. 4-Class Category</text>
-              <text x="468" y="371" text-anchor="middle" font-size="9.5" fill="#d6ebde">Obj / Attr / Rel / Scene</text>
+              <rect x="386" y="345" width="165" height="32" rx="5" fill="#c4e6e1" stroke="#5fb5ad"/>
+              <text x="468" y="359" text-anchor="middle" font-size="10.8" font-weight="700" fill="#0d3f3c">3. 4-Class Category</text>
+              <text x="468" y="371" text-anchor="middle" font-size="9.5" fill="#1b7a73">Obj / Attr / Rel / Scene</text>
 
-              <rect x="563" y="345" width="165" height="32" rx="5" fill="#3a7d5c"/>
-              <text x="645" y="359" text-anchor="middle" font-size="10.8" font-weight="700" fill="#ffffff">4. Image Fix Guidance</text>
-              <text x="645" y="371" text-anchor="middle" font-size="9.5" fill="#d6ebde">Inpaint / re-gen target</text>
+              <rect x="563" y="345" width="165" height="32" rx="5" fill="#c4e6e1" stroke="#5fb5ad"/>
+              <text x="645" y="359" text-anchor="middle" font-size="10.8" font-weight="700" fill="#0d3f3c">4. Image Fix Guidance</text>
+              <text x="645" y="371" text-anchor="middle" font-size="9.5" fill="#1b7a73">Inpaint / re-gen target</text>
             </svg>
           </div>
         </div>
@@ -700,21 +723,21 @@
         <div class="box-hdr">3. Stage I In-Domain Evaluation (HalLoc-val)</div>
         <div class="box-body">
           <div class="box-top">
-            <p style="font-size:11px; color:#5c5346; margin-bottom:2px;"><strong>SFT Checkpoint Sweep on HalLoc-val (17,852 items / 1,700 images):</strong></p>
+            <p style="font-size:11px; color:#55607e; margin-bottom:2px;"><strong>SFT Checkpoint Sweep on HalLoc-val (17,852 items / 1,700 images):</strong></p>
             <table style="font-size:10.4px;">
               <thead>
-                <tr><th style="padding:3px 4px;">SFT Checkpoint</th><th style="padding:3px 4px;">Total Loss</th><th style="padding:3px 4px;">Caption Loss</th><th style="padding:3px 4px;">VQA Loss</th><th style="padding:3px 4px;">Rank</th></tr>
+                <tr><th style="background:#dde4f7; color:#1f2a5c; border-bottom:1.5px solid #aebbe6; padding:3px 4px;">SFT Checkpoint</th><th style="background:#dde4f7; color:#1f2a5c; border-bottom:1.5px solid #aebbe6; padding:3px 4px;">Total Loss</th><th style="background:#dde4f7; color:#1f2a5c; border-bottom:1.5px solid #aebbe6; padding:3px 4px;">Caption Loss</th><th style="background:#dde4f7; color:#1f2a5c; border-bottom:1.5px solid #aebbe6; padding:3px 4px;">VQA Loss</th><th style="background:#dde4f7; color:#1f2a5c; border-bottom:1.5px solid #aebbe6; padding:3px 4px;">Rank</th></tr>
               </thead>
               <tbody>
-                <tr><td style="padding:2.2px 6px;">checkpoint-1000</td><td style="padding:2.2px 4px;">1.2746</td><td style="padding:2.2px 4px;">0.6857</td><td style="padding:2.2px 4px;">1.6474</td><td style="padding:2.2px 4px;">#9</td></tr>
-                <tr class="row-best"><td style="padding:2.2px 6px;">checkpoint-2000 (Anchor)</td><td style="padding:2.2px 4px;">1.1616</td><td style="padding:2.2px 4px;">0.6323</td><td style="padding:2.2px 4px;">1.4967</td><td style="padding:2.2px 4px;">#1</td></tr>
-                <tr><td style="padding:2.2px 6px;">checkpoint-3000</td><td style="padding:2.2px 4px;">1.1844</td><td style="padding:2.2px 4px;">0.6322</td><td style="padding:2.2px 4px;">1.5339</td><td style="padding:2.2px 4px;">#3</td></tr>
-                <tr><td style="padding:2.2px 6px;">checkpoint-4000</td><td style="padding:2.2px 4px;">1.1743</td><td style="padding:2.2px 4px;">0.6204</td><td style="padding:2.2px 4px;">1.5250</td><td style="padding:2.2px 4px;">#2</td></tr>
-                <tr><td style="padding:2.2px 6px;">checkpoint-5000</td><td style="padding:2.2px 4px;">1.2139</td><td style="padding:2.2px 4px;">0.6361</td><td style="padding:2.2px 4px;">1.5796</td><td style="padding:2.2px 4px;">#4</td></tr>
-                <tr><td style="padding:2.2px 6px;">checkpoint-6000</td><td style="padding:2.2px 4px;">1.2171</td><td style="padding:2.2px 4px;">0.6368</td><td style="padding:2.2px 4px;">1.5845</td><td style="padding:2.2px 4px;">#5</td></tr>
-                <tr><td style="padding:2.2px 6px;">checkpoint-7000</td><td style="padding:2.2px 4px;">1.2454</td><td style="padding:2.2px 4px;">0.6537</td><td style="padding:2.2px 4px;">1.6199</td><td style="padding:2.2px 4px;">#7</td></tr>
-                <tr><td style="padding:2.2px 6px;">checkpoint-8000</td><td style="padding:2.2px 4px;">1.2402</td><td style="padding:2.2px 4px;">0.6553</td><td style="padding:2.2px 4px;">1.6105</td><td style="padding:2.2px 4px;">#6</td></tr>
-                <tr><td style="padding:2.2px 6px;">checkpoint-8650 (Final)</td><td style="padding:2.2px 4px;">1.2456</td><td style="padding:2.2px 4px;">0.6584</td><td style="padding:2.2px 4px;">1.6173</td><td style="padding:2.2px 4px;">#8</td></tr>
+                <tr><td style="padding:2.2px 6px;">checkpoint-1000</td><td style="padding:2.2px 4px;">1.2746</td><td style="padding:2.2px 4px;">0.6857</td><td style="padding:2.2px 4px;">1.6474</td><td style="padding:2.2px 4px;">9</td></tr>
+                <tr class="row-best"><td style="padding:2.2px 6px;">checkpoint-2000 (Anchor)</td><td style="padding:2.2px 4px;">1.1616</td><td style="padding:2.2px 4px;">0.6323</td><td style="padding:2.2px 4px;">1.4967</td><td style="padding:2.2px 4px;">1</td></tr>
+                <tr><td style="padding:2.2px 6px;">checkpoint-3000</td><td style="padding:2.2px 4px;">1.1844</td><td style="padding:2.2px 4px;">0.6322</td><td style="padding:2.2px 4px;">1.5339</td><td style="padding:2.2px 4px;">3</td></tr>
+                <tr><td style="padding:2.2px 6px;">checkpoint-4000</td><td style="padding:2.2px 4px;">1.1743</td><td style="padding:2.2px 4px;">0.6204</td><td style="padding:2.2px 4px;">1.5250</td><td style="padding:2.2px 4px;">2</td></tr>
+                <tr><td style="padding:2.2px 6px;">checkpoint-5000</td><td style="padding:2.2px 4px;">1.2139</td><td style="padding:2.2px 4px;">0.6361</td><td style="padding:2.2px 4px;">1.5796</td><td style="padding:2.2px 4px;">4</td></tr>
+                <tr><td style="padding:2.2px 6px;">checkpoint-6000</td><td style="padding:2.2px 4px;">1.2171</td><td style="padding:2.2px 4px;">0.6368</td><td style="padding:2.2px 4px;">1.5845</td><td style="padding:2.2px 4px;">5</td></tr>
+                <tr><td style="padding:2.2px 6px;">checkpoint-7000</td><td style="padding:2.2px 4px;">1.2454</td><td style="padding:2.2px 4px;">0.6537</td><td style="padding:2.2px 4px;">1.6199</td><td style="padding:2.2px 4px;">7</td></tr>
+                <tr><td style="padding:2.2px 6px;">checkpoint-8000</td><td style="padding:2.2px 4px;">1.2402</td><td style="padding:2.2px 4px;">0.6553</td><td style="padding:2.2px 4px;">1.6105</td><td style="padding:2.2px 4px;">6</td></tr>
+                <tr><td style="padding:2.2px 6px;">checkpoint-8650 (Final)</td><td style="padding:2.2px 4px;">1.2456</td><td style="padding:2.2px 4px;">0.6584</td><td style="padding:2.2px 4px;">1.6173</td><td style="padding:2.2px 4px;">8</td></tr>
               </tbody>
             </table>
             <div class="sub-h" style="margin-top:6px;">In-Domain Checkpoint Analysis</div>
@@ -734,7 +757,7 @@
         <div class="box-hdr">4. Stage I Out-of-Domain Evaluation: MHaluBench (400 Items)</div>
         <div class="box-body">
           <div class="box-top">
-            <p style="font-size:11.3px; color:#5c5346; margin-bottom:2px;"><strong>Benchmark Granularity:</strong> 400 items comprising 896 Segments decomposed into 1,465 Atomic Claims.</p>
+            <p style="font-size:11.3px; color:#55607e; margin-bottom:2px;"><strong>Benchmark Granularity:</strong> 400 items comprising 896 Segments decomposed into 1,465 Atomic Claims.</p>
             <table>
               <thead>
                 <tr><th>Model</th><th>Size</th><th>Seg P</th><th>Seg R</th><th>Seg MacF1</th><th>Clm P</th><th>Clm R</th><th>Clm MacF1</th></tr>
@@ -767,21 +790,20 @@
         <div class="box-body" style="gap:6px;">
           <div class="box-top" style="gap:4px;">
             <div class="sub-h">Proposed Phase II Extensions</div>
-            <ul style="margin-bottom:4px;">
-              <li style="font-size:12.2px; line-height:1.42; margin-bottom:7px;"><strong>Stage I High-Res Scaling:</strong> Expand 3-source LN-DPO (3K pairs) with higher max_pixels (7B) to cut OCR misses.</li>
-              <li style="font-size:12.2px; line-height:1.42; margin-bottom:7px;"><strong>Stage II (Part A) - Reversed Supervision:</strong> Train on 57,876 HalLoc-Caption pairs (visible contradictions) from cp2000.</li>
-              <li style="font-size:12.2px; line-height:1.42; margin-bottom:7px;"><strong>Stage II (Part B) - Diffusion Benchmarks:</strong> Evaluate on RichHF-18K, EvalMuse-40K, and GenEval vs. TIFA and DSG.</li>
-              <li style="font-size:12.2px; line-height:1.42; margin-bottom:7px;"><strong>Closed-Loop Image Repair:</strong> Feed HALO-Gen's Image Fix Guidance JSON into diffusion inpainting for re-generation.</li>
-              <li style="font-size:12.2px; line-height:1.42; margin-bottom:4px;"><strong>Hierarchical Video Grounding:</strong> Extend span localization to the 15s subclip and combined-video summary dataset.</li>
+            <ul style="margin-bottom:6px;">
+              <li style="font-size:12.2px; line-height:1.46; margin-bottom:10px;"><strong>Stage I High-Res Scaling:</strong> Expand 3-source LN-DPO (3K pairs) with higher max_pixels (7B) to cut OCR misses.</li>
+              <li style="font-size:12.2px; line-height:1.46; margin-bottom:10px;"><strong>Stage II (Part A) - Reversed Supervision:</strong> Train on 57,876 HalLoc-Caption pairs (visible contradictions) from cp2000.</li>
+              <li style="font-size:12.2px; line-height:1.46; margin-bottom:10px;"><strong>Stage II (Part B) - Diffusion Benchmarks:</strong> Evaluate on RichHF-18K, EvalMuse-40K, and GenEval vs. TIFA and DSG.</li>
+              <li style="font-size:12.2px; line-height:1.46; margin-bottom:4px;"><strong>Closed-Loop Image Repair:</strong> Feed HALO-Gen's Image Fix Guidance JSON into diffusion inpainting for re-generation.</li>
             </ul>
 
             <div class="sub-h" style="margin-top:6px;">Key References</div>
-            <ol style="font-size:11.5px; line-height:1.4;">
-              <li style="margin-bottom:5px;"><strong>ZINA:</strong> Wada et al., <em>ZINA: Multimodal Fine-grained Hallucination Detection &amp; Editing</em>, CVPR 2026.</li>
-              <li style="margin-bottom:5px;"><strong>HalLoc:</strong> Park et al., <em>HalLoc: Token-level Localization of Hallucinations for VLMs</em>, CVPR 2025.</li>
-              <li style="margin-bottom:5px;"><strong>MHaluBench:</strong> Chen et al., <em>Unified Hallucination Detection for MLLMs</em>, ACL 2024.</li>
-              <li style="margin-bottom:5px;">Bai et al., <em>Qwen2.5-VL</em> (2025); Rafailov et al., <em>Direct Preference Optimization (DPO)</em>, NeurIPS 2023.</li>
-              <li style="margin-bottom:2px;">Cho et al., <em>Davidsonian Scene Graph (DSG)</em>, ICLR 2024; Liang et al., <em>RichHF-18K</em>, CVPR 2024.</li>
+            <ol>
+              <li style="font-size:12.2px; line-height:1.42; margin-bottom:6px;"><strong>ZINA:</strong> Wada et al., <em>ZINA: Multimodal Fine-grained Hallucination Detection &amp; Editing</em>, CVPR 2026.</li>
+              <li style="font-size:12.2px; line-height:1.42; margin-bottom:6px;"><strong>HalLoc:</strong> Park et al., <em>HalLoc: Token-level Localization of Hallucinations for VLMs</em>, CVPR 2025.</li>
+              <li style="font-size:12.2px; line-height:1.42; margin-bottom:6px;"><strong>MHaluBench:</strong> Chen et al., <em>Unified Hallucination Detection for MLLMs</em>, ACL 2024.</li>
+              <li style="font-size:12.2px; line-height:1.42; margin-bottom:6px;">Bai et al., <em>Qwen2.5-VL</em> (2025); Rafailov et al., <em>Direct Preference Optimization (DPO)</em>, NeurIPS 2023.</li>
+              <li style="font-size:12.2px; line-height:1.42; margin-bottom:2px;">Cho et al., <em>Davidsonian Scene Graph (DSG)</em>, ICLR 2024; Liang et al., <em>RichHF-18K</em>, CVPR 2024.</li>
             </ol>
           </div>
           <div class="note" style="font-size:11.3px; padding:6px 9px; margin-top:auto;">
